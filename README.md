@@ -1,5 +1,7 @@
 # Quaestio
 
+**Pré-registro do 48º Exame:** congelado em 30/12/2026, tag `preregistro-48-v1.0`. Zenodo: https://doi.org/10.5281/zenodo.25808819 . sha256 do `preregistro.json`: `87a8ceaa69339a8d2902606944694785da1b0466adda6a7bb39da835cd4b001e`. Cópia pública com histórico próprio; o hash do código confere com o pré-registro (`npx tsx src/cli.ts conferir-codigo --preregistro resultados/exame-48/preregistro/preregistro.json`).
+
 **Benchmark prospectivo e pré-registrado de modelos de linguagem na 1ª fase do Exame de Ordem (OAB).**
 
 Toda IA parece boa numa prova que ela já viu. O Quaestio testa os modelos numa prova que ainda não existia quando eles
