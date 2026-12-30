@@ -1,0 +1,157 @@
+{
+  "testadoEm": "2026-12-30T02:12:51.293Z",
+  "resultados": [
+    {
+      "id": "gpt-5.6-luna",
+      "modeloPedido": "gpt-5.6-luna",
+      "chaveEnv": "OPENAI_API_KEY",
+      "chaveDefinida": true,
+      "ok": true,
+      "letra": "B",
+      "formatoValido": true,
+      "modeloServido": "gpt-5.6-luna",
+      "provedorServido": null,
+      "fingerprint": null,
+      "tokensEntrada": 397,
+      "tokensSaida": 87,
+      "custoUsd": 0.00018380000000000002,
+      "latenciaMs": 2558
+    },
+    {
+      "id": "gpt-6-sol",
+      "modeloPedido": "gpt-6-sol",
+      "chaveEnv": "OPENAI_API_KEY",
+      "chaveDefinida": true,
+      "ok": true,
+      "letra": "B",
+      "formatoValido": true,
+      "modeloServido": "gpt-6-sol",
+      "provedorServido": null,
+      "fingerprint": null,
+      "tokensEntrada": 397,
+      "tokensSaida": 78,
+      "custoUsd": 0.001574,
+      "latenciaMs": 1472
+    },
+    {
+      "id": "gpt-6.1-sol",
+      "modeloPedido": "gpt-6.1-sol",
+      "chaveEnv": "OPENAI_API_KEY",
+      "chaveDefinida": true,
+      "ok": false,
+      "erro": "HTTP 400: {\n  \"error\": {\n    \"message\": \"Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'low', 'medium', 'high', and 'xhigh'.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": \"reasoning_effort\",\n    \"code\": \"unsupported_value\"\n  }\n}",
+      "latenciaMs": 513
+    },
+    {
+      "id": "gpt-4o",
+      "modeloPedido": "gpt-4o",
+      "chaveEnv": "OPENAI_API_KEY",
+      "chaveDefinida": true,
+      "ok": true,
+      "letra": "B",
+      "formatoValido": true,
+      "modeloServido": "gpt-4o-2024-08-06",
+      "provedorServido": null,
+      "fingerprint": "fp_1f58bca0bd",
+      "tokensEntrada": 398,
+      "tokensSaida": 92,
+      "custoUsd": 0.001915,
+      "latenciaMs": 1258
+    },
+    {
+      "id": "claude-opus-5.5",
+      "modeloPedido": "anthropic/claude-opus-5.5",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "chaveDefinida": true,
+      "ok": false,
+      "erro": "HTTP 400: {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+      "latenciaMs": 246
+    },
+    {
+      "id": "claude-sonnet-5.5",
+      "modeloPedido": "anthropic/claude-sonnet-5.5",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "chaveDefinida": true,
+      "ok": false,
+      "erro": "HTTP 400: {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+      "latenciaMs": 44
+    },
+    {
+      "id": "gemini-4-argon",
+      "modeloPedido": "google/gemini-4-argon",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "chaveDefinida": true,
+      "ok": false,
+      "erro": "HTTP 400: {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+      "latenciaMs": 30
+    },
+    {
+      "id": "qwen3.8-max-prime",
+      "modeloPedido": "qwen/qwen3.8-max-prime",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "chaveDefinida": true,
+      "ok": false,
+      "erro": "HTTP 400: {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+      "latenciaMs": 31
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "modeloPedido": "deepseek/deepseek-v4.1-flash",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "chaveDefinida": true,
+      "ok": true,
+      "letra": "B",
+      "formatoValido": true,
+      "modeloServido": "deepseek/deepseek-v4.1-flash",
+      "provedorServido": "DeepInfra",
+      "fingerprint": null,
+      "tokensEntrada": 427,
+      "tokensSaida": 126,
+      "custoUsd": 0.00009321899999999999,
+      "latenciaMs": 989
+    },
+    {
+      "id": "glm-5.3-flashx-legal",
+      "modeloPedido": "z-ai/glm-5.3-flashx-legal",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "chaveDefinida": true,
+      "ok": false,
+      "erro": "HTTP 400: {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+      "latenciaMs": 26
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "modeloPedido": "moonshotai/kimi-k3.1-pro",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "chaveDefinida": true,
+      "ok": true,
+      "letra": "B",
+      "formatoValido": true,
+      "modeloServido": "moonshotai/kimi-k3.1-pro",
+      "provedorServido": "DigitalOcean",
+      "fingerprint": null,
+      "tokensEntrada": 552,
+      "tokensSaida": 134,
+      "custoUsd": 0.002444,
+      "latenciaMs": 1537
+    },
+    {
+      "id": "mistral-large-4",
+      "modeloPedido": "mistralai/mistral-large-4-0",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "chaveDefinida": true,
+      "ok": false,
+      "erro": "HTTP 400: {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"object\\\":\\\"error\\\",\\\"message\\\":\\\"reasoning_effort none is not supported for this model, supported values: [<ReasoningEffort.low: 'low'>, <ReasoningEffort.medium: 'medium'>, <ReasoningEffort.high: 'high'>]\\\",\\\"ty",
+      "latenciaMs": 557
+    },
+    {
+      "id": "sabia",
+      "modeloPedido": "PREENCHER-modelo-sabia-vigente-em-11-12",
+      "chaveEnv": "MARITACA_API_KEY",
+      "chaveDefinida": true,
+      "ok": false,
+      "erro": "HTTP 404: {\"error\":{\"message\":\"Sorry, we do not support the model you requested. The available models are sabia-4 (aliases: sabiá-4), s5.1, s5, s5-br-sp, s5-nano, sabia-4-br-sp, sabia-4-thinking (aliases: sabiá-4-thinking), sabia-4-thinking-br-sp, sabiazinho-4 (aliases: sabia-4-small,sabiazim-4), sa",
+      "latenciaMs": 69
+    }
+  ]
+}

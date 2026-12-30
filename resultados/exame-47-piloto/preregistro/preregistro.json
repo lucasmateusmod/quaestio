@@ -1,0 +1,160 @@
+{
+  "benchVersao": "0.1.0",
+  "promptVersao": "bench-oab-f1-v1",
+  "promptSha256": "68ae6a7accf2cfe61cb1998f6ecbac3c09852434bd581b58994e628695738d27",
+  "codigoSha256": "a3d0081e78184441956abc553bc035932c5eb72f1899a59e6aced05954cca3d9",
+  "codigoArquivos": [
+    {
+      "caminho": "cli.ts",
+      "sha256": "4c2b52ace8b18ab8840c44bbc4d6e0d31b75e81efd6993d7da32e7ed4eaabeb0"
+    },
+    {
+      "caminho": "esquemas.ts",
+      "sha256": "7db99c48db3f22513808541b794d4848c5971c063c115ffcfb390380e9c35f06"
+    },
+    {
+      "caminho": "execucao.ts",
+      "sha256": "26f525661b50b25955414b8d1a0d743b92e4563e61ba41db5a21afc4352af82a"
+    },
+    {
+      "caminho": "fundamentos.ts",
+      "sha256": "a641238c929be64b7723de6f326d84b94c75d92e49165345d0964d01fa2be8e6"
+    },
+    {
+      "caminho": "hash.ts",
+      "sha256": "c2e1e518b1d83adf770954beb579505793bb8d2b8b8881def5c1175f31d5cee9"
+    },
+    {
+      "caminho": "interpretar.ts",
+      "sha256": "5f8ec974fd3dcb0526403ce57e062f8eb6cb778e95a1ac44a40d7a6a2458d8dc"
+    },
+    {
+      "caminho": "palpite.ts",
+      "sha256": "2bffcb99dfc4a27b7f72fe9b256eedc0ecd64492ed6639d995d9c4d22d2c941c"
+    },
+    {
+      "caminho": "participantes.ts",
+      "sha256": "20c62f1a8367c08a5f202da561cb3ec1d0b7bad77183cad91b0674e290fb6e11"
+    },
+    {
+      "caminho": "placar.ts",
+      "sha256": "fe167e036eeb6ceb5694e8ede19820d927dcc67bb54f5e59e30e9d2a407ff635"
+    },
+    {
+      "caminho": "prompt.ts",
+      "sha256": "6d406ba2aec5faceab25158dc7d8bb1846da21fa1b5d7c3a23374798db28573a"
+    }
+  ],
+  "gitCommit": "53ac7805f8cbc3649e6f29f1b88d78e7afb60c04",
+  "configSha256": "5a1daa80f5b02b08c31b6ec7d5c9c5a893ee2e7e84d87b0641c692993d9e5bdf",
+  "config": {
+    "participantes": [
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://api.openai.com/v1",
+        "id": "gpt-5.6-luna",
+        "modelo": "gpt-5.6-luna",
+        "chaveEnv": "OPENAI_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 0.2,
+          "saida": 1.2
+        },
+        "params": {
+          "reasoning_effort": "none"
+        },
+        "maxTokens": 1200,
+        "campoMaxTokens": "max_completion_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://api.openai.com/v1",
+        "id": "gpt-5.6-terra",
+        "modelo": "gpt-5.6-terra",
+        "chaveEnv": "OPENAI_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 2,
+          "saida": 12
+        },
+        "params": {
+          "reasoning_effort": "none"
+        },
+        "maxTokens": 1200,
+        "campoMaxTokens": "max_completion_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://api.openai.com/v1",
+        "id": "gpt-4.1",
+        "modelo": "gpt-4.1",
+        "chaveEnv": "OPENAI_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 2,
+          "saida": 8
+        },
+        "params": {
+          "temperature": 0.4
+        },
+        "maxTokens": 1200,
+        "campoMaxTokens": "max_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://api.openai.com/v1",
+        "id": "gpt-4o",
+        "modelo": "gpt-4o",
+        "chaveEnv": "OPENAI_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 2.5,
+          "saida": 10
+        },
+        "params": {
+          "temperature": 0.4
+        },
+        "maxTokens": 1200,
+        "campoMaxTokens": "max_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://api.openai.com/v1",
+        "id": "gpt-6-luna_pos-prova",
+        "modelo": "gpt-6-luna",
+        "chaveEnv": "OPENAI_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 0.1,
+          "saida": 0.5
+        },
+        "params": {
+          "reasoning_effort": "none"
+        },
+        "maxTokens": 1200,
+        "campoMaxTokens": "max_completion_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://api.openai.com/v1",
+        "id": "gpt-6-sol_pos-prova",
+        "modelo": "gpt-6-sol",
+        "chaveEnv": "OPENAI_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 2,
+          "saida": 10
+        },
+        "params": {
+          "reasoning_effort": "none"
+        },
+        "maxTokens": 1200,
+        "campoMaxTokens": "max_completion_tokens"
+      }
+    ],
+    "rodadas": 3,
+    "concorrencia": 4,
+    "timeoutMs": 120000
+  },
+  "anexos": [],
+  "regras": {
+    "nota": "acertos nas válidas + anuladas (creditadas a todos), média das rodadas",
+    "notaDeCorte": "50% das questões",
+    "gabarito": "definitivo da FGV; placar com o preliminar é marcado como provisório"
+  },
+  "criadoEm": "2026-11-07T04:52:16.729Z"
+}

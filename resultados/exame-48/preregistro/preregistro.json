@@ -1,0 +1,388 @@
+{
+  "benchVersao": "0.1.2",
+  "promptVersao": "bench-oab-f1-v2",
+  "promptSha256": "392098fe4df4a29d213540957320390f7fc314e4f93011da9f168069c69da0a9",
+  "codigoSha256": "74ffe4e60e8e2d22cf5d004d04726cfc5614cf23326fe1c1bb433b36d180814f",
+  "codigoArquivos": [
+    {
+      "caminho": "package-lock.json",
+      "sha256": "581ef9725d46c00dcf78d8161eb88cb9ec3e7bcfe972465d8aa132502a227180"
+    },
+    {
+      "caminho": "package.json",
+      "sha256": "bd4e025a7135050da282064ec8d35f44b43db0e8e83d37c146c2b28610bcbbae"
+    },
+    {
+      "caminho": "preregistro/48/PREREGISTRO.md",
+      "sha256": "fe895ad527d699c68bd9c9f3bf524aed56a384f966198dbba39c1936100375a2"
+    },
+    {
+      "caminho": "PROTOCOLO.md",
+      "sha256": "9baf72a0d2d3df75d5c605a52a6c4dbdaef716b4cfb177799bfe9593a7080ada"
+    },
+    {
+      "caminho": "src/cli.ts",
+      "sha256": "8f94c5b5f8e7edb814da1051fba969bd5750ed126f052d33ff41b5379efb35ff"
+    },
+    {
+      "caminho": "src/comparar.ts",
+      "sha256": "9fa8c3e49a2d68fd8655c926e27bd5ee0c07353eaa99b1045bcb701d44cb86cb"
+    },
+    {
+      "caminho": "src/esquemas.ts",
+      "sha256": "6289f0e5a20b1fb3290f3b9af571141df302ebf669e82f4f112ba6968e16c381"
+    },
+    {
+      "caminho": "src/execucao.ts",
+      "sha256": "99280a2ec3850aa628180b7a1142aeb5d5470e131aac0fda026f18bbae49d7b7"
+    },
+    {
+      "caminho": "src/fundamentos.ts",
+      "sha256": "7c4eadb774c19438236b29b72f26bce938674ba3baffca60a1eff3fd30afc155"
+    },
+    {
+      "caminho": "src/hash.ts",
+      "sha256": "c2e1e518b1d83adf770954beb579505793bb8d2b8b8881def5c1175f31d5cee9"
+    },
+    {
+      "caminho": "src/interpretar.ts",
+      "sha256": "5f8ec974fd3dcb0526403ce57e062f8eb6cb778e95a1ac44a40d7a6a2458d8dc"
+    },
+    {
+      "caminho": "src/palpite.ts",
+      "sha256": "9c2c1913945a92e098f7b45538dd07f2c07eac9a4678c8b4dabb44104fd26832"
+    },
+    {
+      "caminho": "src/participantes.ts",
+      "sha256": "956d83da9ac0e9c77d04143a9254b0ddae565fa7d6844a77be452bf2ca86dd0b"
+    },
+    {
+      "caminho": "src/placar.ts",
+      "sha256": "fe167e036eeb6ceb5694e8ede19820d927dcc67bb54f5e59e30e9d2a407ff635"
+    },
+    {
+      "caminho": "src/prompt.ts",
+      "sha256": "3f45dfa5d72886ac6b78e4ed3c56aa9a3e6eda41c3f20cc565c02ae331bbfe85"
+    },
+    {
+      "caminho": "tools/analisar.ts",
+      "sha256": "0476033995d4e971991be546f941d4304687c9f2bbdf6aa5d47f4525dbd2cdb6"
+    },
+    {
+      "caminho": "tools/caderno-fgv.ts",
+      "sha256": "a099040812b42b510096e550d5806a0625d26d59b17fa31d88add69191495ed1"
+    },
+    {
+      "caminho": "tools/copia-publica.sh",
+      "sha256": "eaa4ee12b61bf3e95ca5f449b900e51b79924ea5205bb71ed64254431048b8fb"
+    },
+    {
+      "caminho": "tools/dia-da-prova.sh",
+      "sha256": "c5ebc154a521170f8a67d1785998af18253184df6c6ba8dec35ebad88832d5a9"
+    },
+    {
+      "caminho": "tools/gabarito-fgv.ts",
+      "sha256": "649f0a0bdf34e2f1fe22fa9cbfe8d3705d7ed4dcd4d4065bc7aed126a075aba0"
+    },
+    {
+      "caminho": "tools/grade.ts",
+      "sha256": "b80673732daaaf275fd8f5e7715182b079e78430daceb2198ff213d0a0d57ddc"
+    },
+    {
+      "caminho": "tools/leis-index.ts",
+      "sha256": "acdc2bcda2811ce9db2b3f1d27c45c8f1ebd6e1138c885a605645f0d80d78583"
+    },
+    {
+      "caminho": "tools/montar-exame.ts",
+      "sha256": "e9e1a935f949dce9d638032020e7c425302b2f5a0aac0a70da8baebd2b54381a"
+    },
+    {
+      "caminho": "tools/reconstruir-prova-47.sh",
+      "sha256": "0ff6545a7f14a746590b3bba0fb7bc4bcaed27adccab0ff0b38d457a097f28ab"
+    },
+    {
+      "caminho": "tsconfig.json",
+      "sha256": "8c785c0d4d90e332362bcada16bfd440c3693eef21cf7c27af6e01b039f4a1de"
+    }
+  ],
+  "gitCommit": "0923cc0fd5a734e8d9fbae39ce8449fa60d976e6",
+  "nodeVersao": "v20.16.0",
+  "configSha256": "4e0fd3c7806c8bf015c925ba7421be02a405dd815c2d1100cdda34cef7a54283",
+  "config": {
+    "participantes": [
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://api.openai.com/v1",
+        "id": "gpt-5.6-luna",
+        "modelo": "gpt-5.6-luna",
+        "chaveEnv": "OPENAI_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 0.2,
+          "saida": 1.2
+        },
+        "params": {
+          "reasoning_effort": "none"
+        },
+        "maxTokens": 1200,
+        "campoMaxTokens": "max_completion_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://api.openai.com/v1",
+        "id": "gpt-6-sol",
+        "modelo": "gpt-6-sol",
+        "chaveEnv": "OPENAI_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 2,
+          "saida": 10
+        },
+        "params": {
+          "reasoning_effort": "none"
+        },
+        "maxTokens": 1200,
+        "campoMaxTokens": "max_completion_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://api.openai.com/v1",
+        "id": "gpt-6.1-sol-low",
+        "modelo": "gpt-6.1-sol",
+        "chaveEnv": "OPENAI_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 2,
+          "saida": 10
+        },
+        "params": {
+          "reasoning_effort": "low"
+        },
+        "maxTokens": 4000,
+        "campoMaxTokens": "max_completion_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://api.openai.com/v1",
+        "id": "gpt-4o",
+        "modelo": "gpt-4o",
+        "chaveEnv": "OPENAI_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 2.5,
+          "saida": 10
+        },
+        "params": {
+          "temperature": 0.4
+        },
+        "maxTokens": 1200,
+        "campoMaxTokens": "max_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "id": "claude-opus-5.5-low",
+        "modelo": "anthropic/claude-opus-5.5",
+        "chaveEnv": "OPENROUTER_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 4,
+          "saida": 20
+        },
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        },
+        "maxTokens": 4000,
+        "campoMaxTokens": "max_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "id": "claude-sonnet-5.5-low",
+        "modelo": "anthropic/claude-sonnet-5.5",
+        "chaveEnv": "OPENROUTER_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 2,
+          "saida": 10
+        },
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        },
+        "maxTokens": 4000,
+        "campoMaxTokens": "max_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "id": "gemini-4-argon-low",
+        "modelo": "google/gemini-4-argon",
+        "chaveEnv": "OPENROUTER_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 2,
+          "saida": 10
+        },
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        },
+        "maxTokens": 4000,
+        "campoMaxTokens": "max_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "id": "qwen3.8-max-prime-low",
+        "modelo": "qwen/qwen3.8-max-prime",
+        "chaveEnv": "OPENROUTER_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 4,
+          "saida": 12
+        },
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        },
+        "maxTokens": 4000,
+        "campoMaxTokens": "max_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "id": "deepseek-v4.1-flash",
+        "modelo": "deepseek/deepseek-v4.1-flash",
+        "chaveEnv": "OPENROUTER_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 0.051,
+          "saida": 0.567
+        },
+        "params": {
+          "temperature": 0.4,
+          "reasoning": {
+            "enabled": false
+          }
+        },
+        "maxTokens": 2000,
+        "campoMaxTokens": "max_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "id": "glm-5.3-flashx-legal-low",
+        "modelo": "z-ai/glm-5.3-flashx-legal",
+        "chaveEnv": "OPENROUTER_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 0.37,
+          "saida": 1.25
+        },
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        },
+        "maxTokens": 4000,
+        "campoMaxTokens": "max_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "id": "kimi-k3.1-pro",
+        "modelo": "moonshotai/kimi-k3.1-pro",
+        "chaveEnv": "OPENROUTER_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 2,
+          "saida": 10
+        },
+        "params": {
+          "temperature": 0.4,
+          "reasoning": {
+            "enabled": false
+          }
+        },
+        "maxTokens": 2000,
+        "campoMaxTokens": "max_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "id": "mistral-large-4-low",
+        "modelo": "mistralai/mistral-large-4-0",
+        "chaveEnv": "OPENROUTER_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 0.7,
+          "saida": 2.1
+        },
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        },
+        "maxTokens": 16000,
+        "campoMaxTokens": "max_tokens"
+      },
+      {
+        "tipo": "openai-compat",
+        "baseUrl": "https://chat.maritaca.ai/api",
+        "id": "sabia",
+        "modelo": "s5",
+        "chaveEnv": "MARITACA_API_KEY",
+        "precoUsdPorMilhao": {
+          "entrada": 0.09,
+          "saida": 0.45
+        },
+        "params": {
+          "temperature": 0.4
+        },
+        "maxTokens": 1200,
+        "campoMaxTokens": "max_tokens"
+      }
+    ],
+    "rodadas": 3,
+    "concorrencia": 8,
+    "timeoutMs": 300000
+  },
+  "anexos": [
+    {
+      "caminho": "caio-meta.json",
+      "sha256": "6c3fa340c360d33cbe434c7d8caaf588d5e9b1d975d16d19b13ed148d32e6d77"
+    },
+    {
+      "caminho": "leis-index.json",
+      "sha256": "f111f812a4a836ef63117596a0ec947f03ae7247646e5ce77c67d8ac57067e00"
+    },
+    {
+      "caminho": "palpite-frequencia.json",
+      "sha256": "ec5df1842e849dccb04beec7943e6b39f412b2a8fc4995af36979ed6b74b03ca"
+    },
+    {
+      "caminho": "palpite-mevio.json",
+      "sha256": "bd26351cb541248ba6c1df49c6ca1cec567b0d44c6d731c764f71b19a2788d07"
+    },
+    {
+      "caminho": "palpite-mevio.md",
+      "sha256": "661b13991b81718536f8c0be398e8d55539ecc77d273b51b2be4bc333c3bb9ab"
+    },
+    {
+      "caminho": "teste-chaves-29-12-a.json",
+      "sha256": "fbc37369974b236c79afa6150edee286c81ee5ccd07cae7d61597826cff59ff3"
+    },
+    {
+      "caminho": "teste-chaves-29-12-b.json",
+      "sha256": "541da89c9bb1622c206dede70e35ab0ae107c746c176d170df5861ab4e62fc92"
+    },
+    {
+      "caminho": "teste-chaves-29-12-c.json",
+      "sha256": "0433937b4cfc3e218be73e0372762f46b133bd0be3db7a10a2335ab163bbec4f"
+    },
+    {
+      "caminho": "teste-limites-48.txt",
+      "sha256": "bd222908fe3ce8f2ed3e41ac849b9645c09d7505f1644267c3d5ea29c0c16869"
+    }
+  ],
+  "regras": {
+    "nota": "acertos nas válidas + anuladas (creditadas a todos), média das rodadas",
+    "notaDeCorte": "50% das questões",
+    "gabarito": "definitivo da FGV; placar com o preliminar é marcado como provisório"
+  },
+  "criadoEm": "2026-12-30T20:28:06.975Z"
+}

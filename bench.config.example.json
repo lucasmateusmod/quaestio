@@ -1,0 +1,49 @@
+{
+  "rodadas": 3,
+  "concorrencia": 4,
+  "timeoutMs": 120000,
+  "participantes": [
+    {
+      "id": "gpt-5.6-luna",
+      "tipo": "openai-compat",
+      "baseUrl": "https://api.openai.com/v1",
+      "modelo": "gpt-5.6-luna",
+      "chaveEnv": "OPENAI_API_KEY",
+      "campoMaxTokens": "max_completion_tokens",
+      "maxTokens": 1200,
+      "precoUsdPorMilhao": { "entrada": 0.2, "saida": 1.2 },
+      "params": { "reasoning_effort": "none" }
+    },
+    {
+      "id": "gpt-4o",
+      "tipo": "openai-compat",
+      "baseUrl": "https://api.openai.com/v1",
+      "modelo": "gpt-4o",
+      "chaveEnv": "OPENAI_API_KEY",
+      "params": { "temperature": 0.4 }
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "tipo": "anthropic",
+      "modelo": "claude-sonnet-5-5",
+      "chaveEnv": "ANTHROPIC_API_KEY",
+      "params": {}
+    },
+    {
+      "id": "sabia",
+      "tipo": "openai-compat",
+      "baseUrl": "https://chat.maritaca.ai/api",
+      "modelo": "PREENCHER-modelo-atual-da-maritaca",
+      "chaveEnv": "MARITACA_API_KEY",
+      "params": { "temperature": 0.4 }
+    },
+    {
+      "id": "qwen-aberto",
+      "tipo": "openai-compat",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "modelo": "PREENCHER-modelo-aberto-no-openrouter",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "params": { "temperature": 0.4 }
+    }
+  ]
+}

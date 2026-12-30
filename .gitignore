@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+*.log
+# Texto das questões: não se republica (baixe o PDF oficial e rode tools/reconstruir-prova-47.sh)
+data/exame-*/prova.json
+resultados/*/prova.json
+# Saídas do testar-modelos (ficam fora do pré-registro e não deixam o git sujo)
+/teste-modelos-*.json

@@ -1,0 +1,560 @@
+{
+  "participante": "frequencia",
+  "metodo": "frequencia",
+  "exameAlvo": 48,
+  "k": 100,
+  "parametros": {
+    "decaimento": null,
+    "cotaPorMateria": false
+  },
+  "historico": {
+    "exames": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      44,
+      46
+    ],
+    "questoes": 603
+  },
+  "artigos": [
+    {
+      "chave": "cf:5",
+      "materia": "Direito Administrativo",
+      "score": 42
+    },
+    {
+      "chave": "estatuto-oab:7",
+      "materia": "Ética Profissional",
+      "score": 22
+    },
+    {
+      "chave": "cf:37",
+      "materia": "Direito Administrativo",
+      "score": 21
+    },
+    {
+      "chave": "cf:150",
+      "materia": "Direito Tributário",
+      "score": 19
+    },
+    {
+      "chave": "cf:102",
+      "materia": "Direito Constitucional",
+      "score": 14
+    },
+    {
+      "chave": "cpc:485",
+      "materia": "Processo Civil",
+      "score": 13
+    },
+    {
+      "chave": "estatuto-oab:34",
+      "materia": "Ética Profissional",
+      "score": 13
+    },
+    {
+      "chave": "cf:109",
+      "materia": "Direitos Humanos",
+      "score": 11
+    },
+    {
+      "chave": "cf:7",
+      "materia": "Direito do Trabalho",
+      "score": 10
+    },
+    {
+      "chave": "cdc:51",
+      "materia": "Direito do Consumidor",
+      "score": 9
+    },
+    {
+      "chave": "cdc:6",
+      "materia": "Direito do Consumidor",
+      "score": 9
+    },
+    {
+      "chave": "cf:12",
+      "materia": "Direito Internacional",
+      "score": 9
+    },
+    {
+      "chave": "cpc:23",
+      "materia": "Direito Internacional",
+      "score": 9
+    },
+    {
+      "chave": "cf:103",
+      "materia": "Direito Constitucional",
+      "score": 8
+    },
+    {
+      "chave": "cf:105",
+      "materia": "Direito Constitucional",
+      "score": 8
+    },
+    {
+      "chave": "cf:14",
+      "materia": "Direito Constitucional",
+      "score": 8
+    },
+    {
+      "chave": "cf:155",
+      "materia": "Direito Tributário",
+      "score": 8
+    },
+    {
+      "chave": "cf:225",
+      "materia": "Direito Ambiental",
+      "score": 8
+    },
+    {
+      "chave": "cpc:21",
+      "materia": "Direito Internacional",
+      "score": 8
+    },
+    {
+      "chave": "cdc:14",
+      "materia": "Direito do Consumidor",
+      "score": 7
+    },
+    {
+      "chave": "cdc:39",
+      "materia": "Direito do Consumidor",
+      "score": 7
+    },
+    {
+      "chave": "cf:103-A",
+      "materia": "Direito Constitucional",
+      "score": 7
+    },
+    {
+      "chave": "cf:62",
+      "materia": "Direito Constitucional",
+      "score": 7
+    },
+    {
+      "chave": "cdc:12",
+      "materia": "Direito do Consumidor",
+      "score": 6
+    },
+    {
+      "chave": "cdc:3",
+      "materia": "Direito do Consumidor",
+      "score": 6
+    },
+    {
+      "chave": "cdc:30",
+      "materia": "Direito do Consumidor",
+      "score": 6
+    },
+    {
+      "chave": "cdc:81",
+      "materia": "Direito do Consumidor",
+      "score": 6
+    },
+    {
+      "chave": "cf:156",
+      "materia": "Direito Tributário",
+      "score": 6
+    },
+    {
+      "chave": "cf:24",
+      "materia": "Direito Ambiental",
+      "score": 6
+    },
+    {
+      "chave": "cf:84",
+      "materia": "Direito Constitucional",
+      "score": 6
+    },
+    {
+      "chave": "cpc:961",
+      "materia": "Direito Internacional",
+      "score": 6
+    },
+    {
+      "chave": "ctn:151",
+      "materia": "Direito Tributário",
+      "score": 6
+    },
+    {
+      "chave": "cdc:18",
+      "materia": "Direito do Consumidor",
+      "score": 5
+    },
+    {
+      "chave": "cdc:2",
+      "materia": "Direito do Consumidor",
+      "score": 5
+    },
+    {
+      "chave": "cdc:25",
+      "materia": "Direito do Consumidor",
+      "score": 5
+    },
+    {
+      "chave": "cdc:4",
+      "materia": "Direito do Consumidor",
+      "score": 5
+    },
+    {
+      "chave": "cf:145",
+      "materia": "Direito Tributário",
+      "score": 5
+    },
+    {
+      "chave": "cf:153",
+      "materia": "Direito Tributário",
+      "score": 5
+    },
+    {
+      "chave": "cf:173",
+      "materia": "Direito Administrativo",
+      "score": 5
+    },
+    {
+      "chave": "cf:30",
+      "materia": "Direito Ambiental",
+      "score": 5
+    },
+    {
+      "chave": "cf:61",
+      "materia": "Direito Constitucional",
+      "score": 5
+    },
+    {
+      "chave": "cp:14",
+      "materia": "Direito Penal",
+      "score": 5
+    },
+    {
+      "chave": "cp:155",
+      "materia": "Direito Penal",
+      "score": 5
+    },
+    {
+      "chave": "cp:157",
+      "materia": "Direito Penal",
+      "score": 5
+    },
+    {
+      "chave": "ctn:97",
+      "materia": "Direito Tributário",
+      "score": 5
+    },
+    {
+      "chave": "estatuto-oab:22",
+      "materia": "Ética Profissional",
+      "score": 5
+    },
+    {
+      "chave": "estatuto-oab:28",
+      "materia": "Ética Profissional",
+      "score": 5
+    },
+    {
+      "chave": "cc:187",
+      "materia": "Direito Civil",
+      "score": 4
+    },
+    {
+      "chave": "cdc:26",
+      "materia": "Direito do Consumidor",
+      "score": 4
+    },
+    {
+      "chave": "cdc:46",
+      "materia": "Direito do Consumidor",
+      "score": 4
+    },
+    {
+      "chave": "cdc:7",
+      "materia": "Direito do Consumidor",
+      "score": 4
+    },
+    {
+      "chave": "cf:154",
+      "materia": "Direito Tributário",
+      "score": 4
+    },
+    {
+      "chave": "cf:158",
+      "materia": "Direito Tributário",
+      "score": 4
+    },
+    {
+      "chave": "cf:22",
+      "materia": "Direito Constitucional",
+      "score": 4
+    },
+    {
+      "chave": "cf:23",
+      "materia": "Direito Ambiental",
+      "score": 4
+    },
+    {
+      "chave": "cf:52",
+      "materia": "Direito Constitucional",
+      "score": 4
+    },
+    {
+      "chave": "cf:97",
+      "materia": "Direito Constitucional",
+      "score": 4
+    },
+    {
+      "chave": "clt:2",
+      "materia": "Direito do Trabalho",
+      "score": 4
+    },
+    {
+      "chave": "cp:107",
+      "materia": "Processo Penal",
+      "score": 4
+    },
+    {
+      "chave": "cp:121",
+      "materia": "Direito Penal",
+      "score": 4
+    },
+    {
+      "chave": "cp:20",
+      "materia": "Direito Penal",
+      "score": 4
+    },
+    {
+      "chave": "cp:29",
+      "materia": "Direito Penal",
+      "score": 4
+    },
+    {
+      "chave": "cp:61",
+      "materia": "Direito Penal",
+      "score": 4
+    },
+    {
+      "chave": "cpc:509",
+      "materia": "Processo Civil",
+      "score": 4
+    },
+    {
+      "chave": "cpc:515",
+      "materia": "Processo Civil",
+      "score": 4
+    },
+    {
+      "chave": "cpc:784",
+      "materia": "Processo Civil",
+      "score": 4
+    },
+    {
+      "chave": "cpc:964",
+      "materia": "Direito Internacional",
+      "score": 4
+    },
+    {
+      "chave": "ctn:175",
+      "materia": "Direito Tributário",
+      "score": 4
+    },
+    {
+      "chave": "estatuto-oab:15",
+      "materia": "Ética Profissional",
+      "score": 4
+    },
+    {
+      "chave": "estatuto-oab:36",
+      "materia": "Ética Profissional",
+      "score": 4
+    },
+    {
+      "chave": "cdc:20",
+      "materia": "Direito do Consumidor",
+      "score": 3
+    },
+    {
+      "chave": "cdc:31",
+      "materia": "Direito do Consumidor",
+      "score": 3
+    },
+    {
+      "chave": "cdc:37",
+      "materia": "Direito do Consumidor",
+      "score": 3
+    },
+    {
+      "chave": "cdc:49",
+      "materia": "Direito do Consumidor",
+      "score": 3
+    },
+    {
+      "chave": "cdc:54",
+      "materia": "Direito do Consumidor",
+      "score": 3
+    },
+    {
+      "chave": "ced:50",
+      "materia": "Ética Profissional",
+      "score": 3
+    },
+    {
+      "chave": "cf:129",
+      "materia": "Processo Penal",
+      "score": 3
+    },
+    {
+      "chave": "cf:146",
+      "materia": "Direito Tributário",
+      "score": 3
+    },
+    {
+      "chave": "cf:152",
+      "materia": "Direito Tributário",
+      "score": 3
+    },
+    {
+      "chave": "cf:231",
+      "materia": "Direitos Humanos",
+      "score": 3
+    },
+    {
+      "chave": "cf:35",
+      "materia": "Direito Constitucional",
+      "score": 3
+    },
+    {
+      "chave": "cf:4",
+      "materia": "Direito Ambiental",
+      "score": 3
+    },
+    {
+      "chave": "cf:40",
+      "materia": "Direito Constitucional",
+      "score": 3
+    },
+    {
+      "chave": "cf:49",
+      "materia": "Direito Ambiental",
+      "score": 3
+    },
+    {
+      "chave": "cf:60",
+      "materia": "Direito Constitucional",
+      "score": 3
+    },
+    {
+      "chave": "clt:428",
+      "materia": "Direito do Trabalho",
+      "score": 3
+    },
+    {
+      "chave": "clt:895",
+      "materia": "Processo do Trabalho",
+      "score": 3
+    },
+    {
+      "chave": "cp:18",
+      "materia": "Direito Penal",
+      "score": 3
+    },
+    {
+      "chave": "cp:23",
+      "materia": "Direito Penal",
+      "score": 3
+    },
+    {
+      "chave": "cp:73",
+      "materia": "Direito Penal",
+      "score": 3
+    },
+    {
+      "chave": "cpc:114",
+      "materia": "Processo Civil",
+      "score": 3
+    },
+    {
+      "chave": "cpc:140",
+      "materia": "Filosofia do Direito",
+      "score": 3
+    },
+    {
+      "chave": "cpc:22",
+      "materia": "Direito Internacional",
+      "score": 3
+    },
+    {
+      "chave": "cpc:25",
+      "materia": "Direito Internacional",
+      "score": 3
+    },
+    {
+      "chave": "cpc:337",
+      "materia": "Processo Civil",
+      "score": 3
+    },
+    {
+      "chave": "cpc:338",
+      "materia": "Processo Civil",
+      "score": 3
+    },
+    {
+      "chave": "cpc:339",
+      "materia": "Processo Civil",
+      "score": 3
+    },
+    {
+      "chave": "cpc:960",
+      "materia": "Direito Internacional",
+      "score": 3
+    },
+    {
+      "chave": "cpc:963",
+      "materia": "Direito Internacional",
+      "score": 3
+    },
+    {
+      "chave": "cpc:966",
+      "materia": "Processo Civil",
+      "score": 3
+    }
+  ]
+}

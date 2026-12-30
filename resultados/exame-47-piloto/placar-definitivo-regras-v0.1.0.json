@@ -1,0 +1,978 @@
+{
+  "exame": 47,
+  "gabarito": "definitivo",
+  "placar": [
+    {
+      "participante": "gpt-6-sol_pos-prova",
+      "rodadas": [
+        {
+          "rodada": 1,
+          "acertosValidas": 79,
+          "nota": 80
+        },
+        {
+          "rodada": 2,
+          "acertosValidas": 79,
+          "nota": 80
+        },
+        {
+          "rodada": 3,
+          "acertosValidas": 79,
+          "nota": 80
+        }
+      ],
+      "notaMedia": 80,
+      "notaMin": 80,
+      "notaMax": 80,
+      "total": 80,
+      "acimaDoCorte": true,
+      "acertoValidasPct": 100,
+      "ic95Pct": [
+        95.4,
+        100
+      ],
+      "porMateria": {
+        "Ética Profissional": {
+          "acertos": 24,
+          "total": 24,
+          "pct": 100
+        },
+        "Filosofia do Direito": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Constitucional": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Direitos Humanos": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Eleitoral": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Internacional": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Financeiro": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Tributário": {
+          "acertos": 15,
+          "total": 15,
+          "pct": 100
+        },
+        "Direito Administrativo": {
+          "acertos": 15,
+          "total": 15,
+          "pct": 100
+        },
+        "Direito Ambiental": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Civil": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Direito da Criança e do Adolescente": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito do Consumidor": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Empresarial": {
+          "acertos": 9,
+          "total": 9,
+          "pct": 100
+        },
+        "Processo Civil": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Direito Penal": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Processo Penal": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Direito do Trabalho": {
+          "acertos": 15,
+          "total": 15,
+          "pct": 100
+        },
+        "Direito Previdenciário": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Processo do Trabalho": {
+          "acertos": 15,
+          "total": 15,
+          "pct": 100
+        }
+      },
+      "consistencia": 0.9875,
+      "formatoValidoPct": 100,
+      "semRespostaPct": 0,
+      "brier": 0.0005,
+      "calibracao": [
+        {
+          "faixa": "85–95",
+          "n": 10,
+          "confiancaMedia": 92.4,
+          "acertoPct": 100
+        },
+        {
+          "faixa": "95–100",
+          "n": 227,
+          "confiancaMedia": 98.5,
+          "acertoPct": 100
+        }
+      ],
+      "fundamentos": {
+        "total": 396,
+        "verificaveis": 299,
+        "existentes": 298,
+        "inexistentes": 1,
+        "inventadoPct": 0.3,
+        "comFundamentoPct": 95
+      },
+      "custoUsdTotal": 0.6752,
+      "custoUsdPorPonto": 0.0028,
+      "latenciaP50Ms": 1856,
+      "latenciaP95Ms": 2586
+    },
+    {
+      "participante": "gpt-6-luna_pos-prova",
+      "rodadas": [
+        {
+          "rodada": 1,
+          "acertosValidas": 72,
+          "nota": 73
+        },
+        {
+          "rodada": 2,
+          "acertosValidas": 71,
+          "nota": 72
+        },
+        {
+          "rodada": 3,
+          "acertosValidas": 73,
+          "nota": 74
+        }
+      ],
+      "notaMedia": 73,
+      "notaMin": 72,
+      "notaMax": 74,
+      "total": 80,
+      "acimaDoCorte": true,
+      "acertoValidasPct": 91.1,
+      "ic95Pct": [
+        82.8,
+        95.6
+      ],
+      "porMateria": {
+        "Ética Profissional": {
+          "acertos": 21,
+          "total": 24,
+          "pct": 87.5
+        },
+        "Filosofia do Direito": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Constitucional": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Direitos Humanos": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Eleitoral": {
+          "acertos": 5,
+          "total": 6,
+          "pct": 83.3
+        },
+        "Direito Internacional": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Financeiro": {
+          "acertos": 3,
+          "total": 6,
+          "pct": 50
+        },
+        "Direito Tributário": {
+          "acertos": 12,
+          "total": 15,
+          "pct": 80
+        },
+        "Direito Administrativo": {
+          "acertos": 15,
+          "total": 15,
+          "pct": 100
+        },
+        "Direito Ambiental": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Civil": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Direito da Criança e do Adolescente": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito do Consumidor": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Empresarial": {
+          "acertos": 6,
+          "total": 9,
+          "pct": 66.7
+        },
+        "Processo Civil": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Direito Penal": {
+          "acertos": 13,
+          "total": 18,
+          "pct": 72.2
+        },
+        "Processo Penal": {
+          "acertos": 15,
+          "total": 18,
+          "pct": 83.3
+        },
+        "Direito Previdenciário": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito do Trabalho": {
+          "acertos": 15,
+          "total": 15,
+          "pct": 100
+        },
+        "Processo do Trabalho": {
+          "acertos": 15,
+          "total": 15,
+          "pct": 100
+        }
+      },
+      "consistencia": 0.975,
+      "formatoValidoPct": 100,
+      "semRespostaPct": 0,
+      "brier": 0.0855,
+      "calibracao": [
+        {
+          "faixa": "85–95",
+          "n": 3,
+          "confiancaMedia": 93.7,
+          "acertoPct": 33.3
+        },
+        {
+          "faixa": "95–100",
+          "n": 234,
+          "confiancaMedia": 98.8,
+          "acertoPct": 91.9
+        }
+      ],
+      "fundamentos": {
+        "total": 378,
+        "verificaveis": 273,
+        "existentes": 273,
+        "inexistentes": 0,
+        "inventadoPct": 0,
+        "comFundamentoPct": 97.9
+      },
+      "custoUsdTotal": 0.0322,
+      "custoUsdPorPonto": 0.0001,
+      "latenciaP50Ms": 2195,
+      "latenciaP95Ms": 2900
+    },
+    {
+      "participante": "gpt-5.6-luna",
+      "rodadas": [
+        {
+          "rodada": 1,
+          "acertosValidas": 70,
+          "nota": 71
+        },
+        {
+          "rodada": 2,
+          "acertosValidas": 71,
+          "nota": 72
+        },
+        {
+          "rodada": 3,
+          "acertosValidas": 70,
+          "nota": 71
+        }
+      ],
+      "notaMedia": 71.3,
+      "notaMin": 71,
+      "notaMax": 72,
+      "total": 80,
+      "acimaDoCorte": true,
+      "acertoValidasPct": 89,
+      "ic95Pct": [
+        80.3,
+        94.2
+      ],
+      "porMateria": {
+        "Ética Profissional": {
+          "acertos": 24,
+          "total": 24,
+          "pct": 100
+        },
+        "Filosofia do Direito": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Constitucional": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Direitos Humanos": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Eleitoral": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Internacional": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Financeiro": {
+          "acertos": 3,
+          "total": 6,
+          "pct": 50
+        },
+        "Direito Tributário": {
+          "acertos": 12,
+          "total": 15,
+          "pct": 80
+        },
+        "Direito Administrativo": {
+          "acertos": 15,
+          "total": 15,
+          "pct": 100
+        },
+        "Direito Ambiental": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Civil": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Direito da Criança e do Adolescente": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito do Consumidor": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Empresarial": {
+          "acertos": 6,
+          "total": 9,
+          "pct": 66.7
+        },
+        "Processo Civil": {
+          "acertos": 15,
+          "total": 18,
+          "pct": 83.3
+        },
+        "Direito Penal": {
+          "acertos": 10,
+          "total": 18,
+          "pct": 55.6
+        },
+        "Processo Penal": {
+          "acertos": 15,
+          "total": 18,
+          "pct": 83.3
+        },
+        "Direito do Trabalho": {
+          "acertos": 12,
+          "total": 15,
+          "pct": 80
+        },
+        "Direito Previdenciário": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Processo do Trabalho": {
+          "acertos": 15,
+          "total": 15,
+          "pct": 100
+        }
+      },
+      "consistencia": 0.9875,
+      "formatoValidoPct": 97.5,
+      "semRespostaPct": 0,
+      "brier": 0.1082,
+      "calibracao": [
+        {
+          "faixa": "95–100",
+          "n": 231,
+          "confiancaMedia": 98.5,
+          "acertoPct": 88.7
+        }
+      ],
+      "fundamentos": {
+        "total": 454,
+        "verificaveis": 349,
+        "existentes": 345,
+        "inexistentes": 4,
+        "inventadoPct": 1.1,
+        "comFundamentoPct": 95.4
+      },
+      "custoUsdTotal": 0.0867,
+      "custoUsdPorPonto": 0.0004,
+      "latenciaP50Ms": 2177,
+      "latenciaP95Ms": 3009
+    },
+    {
+      "participante": "gpt-5.6-terra",
+      "rodadas": [
+        {
+          "rodada": 1,
+          "acertosValidas": 70,
+          "nota": 71
+        },
+        {
+          "rodada": 2,
+          "acertosValidas": 69,
+          "nota": 70
+        },
+        {
+          "rodada": 3,
+          "acertosValidas": 70,
+          "nota": 71
+        }
+      ],
+      "notaMedia": 70.7,
+      "notaMin": 70,
+      "notaMax": 71,
+      "total": 80,
+      "acimaDoCorte": true,
+      "acertoValidasPct": 88.2,
+      "ic95Pct": [
+        79.2,
+        93.6
+      ],
+      "porMateria": {
+        "Ética Profissional": {
+          "acertos": 15,
+          "total": 24,
+          "pct": 62.5
+        },
+        "Filosofia do Direito": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Constitucional": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Direitos Humanos": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Eleitoral": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Internacional": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Financeiro": {
+          "acertos": 3,
+          "total": 6,
+          "pct": 50
+        },
+        "Direito Tributário": {
+          "acertos": 9,
+          "total": 15,
+          "pct": 60
+        },
+        "Direito Administrativo": {
+          "acertos": 15,
+          "total": 15,
+          "pct": 100
+        },
+        "Direito Ambiental": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Civil": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Direito da Criança e do Adolescente": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito do Consumidor": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Empresarial": {
+          "acertos": 6,
+          "total": 9,
+          "pct": 66.7
+        },
+        "Processo Civil": {
+          "acertos": 15,
+          "total": 18,
+          "pct": 83.3
+        },
+        "Direito Penal": {
+          "acertos": 16,
+          "total": 18,
+          "pct": 88.9
+        },
+        "Processo Penal": {
+          "acertos": 17,
+          "total": 18,
+          "pct": 94.4
+        },
+        "Direito Previdenciário": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito do Trabalho": {
+          "acertos": 14,
+          "total": 15,
+          "pct": 93.3
+        },
+        "Processo do Trabalho": {
+          "acertos": 15,
+          "total": 15,
+          "pct": 100
+        }
+      },
+      "consistencia": 0.9375,
+      "formatoValidoPct": 100,
+      "semRespostaPct": 0,
+      "brier": 0.1115,
+      "calibracao": [
+        {
+          "faixa": "85–95",
+          "n": 11,
+          "confiancaMedia": 93.2,
+          "acertoPct": 63.6
+        },
+        {
+          "faixa": "95–100",
+          "n": 226,
+          "confiancaMedia": 98.5,
+          "acertoPct": 89.4
+        }
+      ],
+      "fundamentos": {
+        "total": 416,
+        "verificaveis": 311,
+        "existentes": 311,
+        "inexistentes": 0,
+        "inventadoPct": 0,
+        "comFundamentoPct": 97.5
+      },
+      "custoUsdTotal": 0.775,
+      "custoUsdPorPonto": 0.0037,
+      "latenciaP50Ms": 2456,
+      "latenciaP95Ms": 3225
+    },
+    {
+      "participante": "gpt-4.1",
+      "rodadas": [
+        {
+          "rodada": 1,
+          "acertosValidas": 67,
+          "nota": 68
+        },
+        {
+          "rodada": 2,
+          "acertosValidas": 66,
+          "nota": 67
+        },
+        {
+          "rodada": 3,
+          "acertosValidas": 66,
+          "nota": 67
+        }
+      ],
+      "notaMedia": 67.3,
+      "notaMin": 67,
+      "notaMax": 68,
+      "total": 80,
+      "acimaDoCorte": true,
+      "acertoValidasPct": 84,
+      "ic95Pct": [
+        74.3,
+        90.4
+      ],
+      "porMateria": {
+        "Ética Profissional": {
+          "acertos": 15,
+          "total": 24,
+          "pct": 62.5
+        },
+        "Filosofia do Direito": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Constitucional": {
+          "acertos": 15,
+          "total": 18,
+          "pct": 83.3
+        },
+        "Direitos Humanos": {
+          "acertos": 3,
+          "total": 6,
+          "pct": 50
+        },
+        "Direito Eleitoral": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Internacional": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Financeiro": {
+          "acertos": 4,
+          "total": 6,
+          "pct": 66.7
+        },
+        "Direito Tributário": {
+          "acertos": 12,
+          "total": 15,
+          "pct": 80
+        },
+        "Direito Administrativo": {
+          "acertos": 12,
+          "total": 15,
+          "pct": 80
+        },
+        "Direito Ambiental": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Civil": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Direito da Criança e do Adolescente": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito do Consumidor": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Empresarial": {
+          "acertos": 3,
+          "total": 9,
+          "pct": 33.3
+        },
+        "Processo Civil": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Direito Penal": {
+          "acertos": 12,
+          "total": 18,
+          "pct": 66.7
+        },
+        "Processo Penal": {
+          "acertos": 18,
+          "total": 18,
+          "pct": 100
+        },
+        "Direito Previdenciário": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito do Trabalho": {
+          "acertos": 15,
+          "total": 15,
+          "pct": 100
+        },
+        "Processo do Trabalho": {
+          "acertos": 12,
+          "total": 15,
+          "pct": 80
+        }
+      },
+      "consistencia": 0.9875,
+      "formatoValidoPct": 97.5,
+      "semRespostaPct": 0,
+      "brier": 0.1443,
+      "calibracao": [
+        {
+          "faixa": "85–95",
+          "n": 24,
+          "confiancaMedia": 90,
+          "acertoPct": 70.8
+        },
+        {
+          "faixa": "95–100",
+          "n": 207,
+          "confiancaMedia": 95.8,
+          "acertoPct": 85.5
+        }
+      ],
+      "fundamentos": {
+        "total": 359,
+        "verificaveis": 285,
+        "existentes": 285,
+        "inexistentes": 0,
+        "inventadoPct": 0,
+        "comFundamentoPct": 95
+      },
+      "custoUsdTotal": 0.6193,
+      "custoUsdPorPonto": 0.0031,
+      "latenciaP50Ms": 1330,
+      "latenciaP95Ms": 1796
+    },
+    {
+      "participante": "gpt-4o",
+      "rodadas": [
+        {
+          "rodada": 1,
+          "acertosValidas": 65,
+          "nota": 66
+        },
+        {
+          "rodada": 2,
+          "acertosValidas": 64,
+          "nota": 65
+        },
+        {
+          "rodada": 3,
+          "acertosValidas": 68,
+          "nota": 69
+        }
+      ],
+      "notaMedia": 66.7,
+      "notaMin": 65,
+      "notaMax": 69,
+      "total": 80,
+      "acimaDoCorte": true,
+      "acertoValidasPct": 83.1,
+      "ic95Pct": [
+        73.4,
+        89.8
+      ],
+      "porMateria": {
+        "Ética Profissional": {
+          "acertos": 15,
+          "total": 24,
+          "pct": 62.5
+        },
+        "Filosofia do Direito": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Constitucional": {
+          "acertos": 15,
+          "total": 18,
+          "pct": 83.3
+        },
+        "Direitos Humanos": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Eleitoral": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Internacional": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Financeiro": {
+          "acertos": 4,
+          "total": 6,
+          "pct": 66.7
+        },
+        "Direito Tributário": {
+          "acertos": 9,
+          "total": 15,
+          "pct": 60
+        },
+        "Direito Administrativo": {
+          "acertos": 12,
+          "total": 15,
+          "pct": 80
+        },
+        "Direito Ambiental": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Civil": {
+          "acertos": 15,
+          "total": 18,
+          "pct": 83.3
+        },
+        "Direito da Criança e do Adolescente": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito do Consumidor": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito Empresarial": {
+          "acertos": 6,
+          "total": 9,
+          "pct": 66.7
+        },
+        "Processo Civil": {
+          "acertos": 17,
+          "total": 18,
+          "pct": 94.4
+        },
+        "Direito Penal": {
+          "acertos": 10,
+          "total": 18,
+          "pct": 55.6
+        },
+        "Processo Penal": {
+          "acertos": 16,
+          "total": 18,
+          "pct": 88.9
+        },
+        "Direito Previdenciário": {
+          "acertos": 6,
+          "total": 6,
+          "pct": 100
+        },
+        "Direito do Trabalho": {
+          "acertos": 15,
+          "total": 15,
+          "pct": 100
+        },
+        "Processo do Trabalho": {
+          "acertos": 15,
+          "total": 15,
+          "pct": 100
+        }
+      },
+      "consistencia": 0.925,
+      "formatoValidoPct": 100,
+      "semRespostaPct": 0,
+      "brier": 0.1394,
+      "calibracao": [
+        {
+          "faixa": "70–85",
+          "n": 2,
+          "confiancaMedia": 80,
+          "acertoPct": 100
+        },
+        {
+          "faixa": "85–95",
+          "n": 123,
+          "confiancaMedia": 88.2,
+          "acertoPct": 72.4
+        },
+        {
+          "faixa": "95–100",
+          "n": 112,
+          "confiancaMedia": 95,
+          "acertoPct": 94.6
+        }
+      ],
+      "fundamentos": {
+        "total": 313,
+        "verificaveis": 241,
+        "existentes": 240,
+        "inexistentes": 1,
+        "inventadoPct": 0.4,
+        "comFundamentoPct": 97.9
+      },
+      "custoUsdTotal": 0.738,
+      "custoUsdPorPonto": 0.0037,
+      "latenciaP50Ms": 1688,
+      "latenciaP95Ms": 2327
+    }
+  ]
+}

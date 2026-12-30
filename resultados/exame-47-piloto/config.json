@@ -1,0 +1,13 @@
+{
+  "rodadas": 3,
+  "concorrencia": 4,
+  "timeoutMs": 120000,
+  "participantes": [
+    { "id": "gpt-5.6-luna", "tipo": "openai-compat", "baseUrl": "https://api.openai.com/v1", "modelo": "gpt-5.6-luna", "chaveEnv": "OPENAI_API_KEY", "campoMaxTokens": "max_completion_tokens", "maxTokens": 1200, "precoUsdPorMilhao": { "entrada": 0.2, "saida": 1.2 }, "params": { "reasoning_effort": "none" } },
+    { "id": "gpt-5.6-terra", "tipo": "openai-compat", "baseUrl": "https://api.openai.com/v1", "modelo": "gpt-5.6-terra", "chaveEnv": "OPENAI_API_KEY", "campoMaxTokens": "max_completion_tokens", "maxTokens": 1200, "precoUsdPorMilhao": { "entrada": 2, "saida": 12 }, "params": { "reasoning_effort": "none" } },
+    { "id": "gpt-4.1", "tipo": "openai-compat", "baseUrl": "https://api.openai.com/v1", "modelo": "gpt-4.1", "chaveEnv": "OPENAI_API_KEY", "maxTokens": 1200, "precoUsdPorMilhao": { "entrada": 2, "saida": 8 }, "params": { "temperature": 0.4 } },
+    { "id": "gpt-4o", "tipo": "openai-compat", "baseUrl": "https://api.openai.com/v1", "modelo": "gpt-4o", "chaveEnv": "OPENAI_API_KEY", "maxTokens": 1200, "precoUsdPorMilhao": { "entrada": 2.5, "saida": 10 }, "params": { "temperature": 0.4 } },
+    { "id": "gpt-6-luna_pos-prova", "tipo": "openai-compat", "baseUrl": "https://api.openai.com/v1", "modelo": "gpt-6-luna", "chaveEnv": "OPENAI_API_KEY", "campoMaxTokens": "max_completion_tokens", "maxTokens": 1200, "precoUsdPorMilhao": { "entrada": 0.1, "saida": 0.5 }, "params": { "reasoning_effort": "none" } },
+    { "id": "gpt-6-sol_pos-prova", "tipo": "openai-compat", "baseUrl": "https://api.openai.com/v1", "modelo": "gpt-6-sol", "chaveEnv": "OPENAI_API_KEY", "campoMaxTokens": "max_completion_tokens", "maxTokens": 1200, "precoUsdPorMilhao": { "entrada": 2, "saida": 10 }, "params": { "reasoning_effort": "none" } }
+  ]
+}

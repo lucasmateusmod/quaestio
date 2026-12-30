@@ -1,0 +1,7 @@
+O protocolo (PROTOCOLO.md), os relatórios (PILOTO-47.md e pré-registros) e os resultados (pasta resultados/, exceto o
+texto das questões, que não é publicado) estão sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0).
+
+Texto da licença: https://creativecommons.org/licenses/by/4.0/legalcode.pt
+
+As questões do Exame de Ordem pertencem à banca organizadora e não fazem parte deste repositório. Os trechos curtos em
+tools/fixtures/ servem apenas para testar o parser do caderno oficial.

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Se usar o Quaestio, cite assim."
+title: "Quaestio: benchmark prospectivo e pré-registrado de modelos de linguagem no Exame de Ordem"
+abstract: >-
+  Benchmark prospectivo de modelos de linguagem na 1ª fase do Exame de Ordem (OAB). Tudo é pré-registrado antes da
+  prova, as respostas são seladas com SHA-256 logo após o caderno oficial e o placar mede acerto, fundamento legal
+  inexistente, calibração e custo.
+type: software
+authors:
+  - given-names: "Lucas Mateus"
+    family-names: "de Oliveira Duarte"
+version: "0.1.2"
+date-released: "2026-12-15"
+license: MIT
+keywords:
+  - benchmark
+  - large language models
+  - legal NLP
+  - Brazilian Bar Exam
+  - Exame de Ordem
+  - pre-registration

@@ -1,0 +1,18 @@
+name: Erro no placar
+description: Uma nota, um fundamento ou um custo calculado errado
+labels: ["errata"]
+body:
+  - type: input
+    id: rodada
+    attributes:
+      label: Rodada e participante
+      description: Por exemplo, Quaestio 47, gpt-4o
+    validations:
+      required: true
+  - type: textarea
+    id: detalhe
+    attributes:
+      label: O que está errado e como você conferiu
+      description: Questão, arquivo e cálculo
+    validations:
+      required: true

@@ -1,0 +1,20 @@
+name: Propor participante
+description: Sugira um modelo para a próxima rodada (antes do congelamento)
+labels: ["participante"]
+body:
+  - type: input
+    id: modelo
+    attributes:
+      label: Modelo e versão exata
+    validations:
+      required: true
+  - type: input
+    id: acesso
+    attributes:
+      label: Como acessar (API, provedor)
+    validations:
+      required: true
+  - type: input
+    id: lancamento
+    attributes:
+      label: Data de lançamento e data de corte do treino, se conhecidas

@@ -1,0 +1,45 @@
+{
+  "participante": "caio",
+  "descricao": "caio: sistema AMICUS em produção (RAG: busca vetorial + teto de contexto) sobre o modelo base abaixo, da OpenAI",
+  "modelo": "gpt-5.6-luna",
+  "parametros": {
+    "max_completion_tokens": 1200,
+    "reasoning_effort": "none"
+  },
+  "embedding": "text-embedding-3-small",
+  "busca": {
+    "modo": "v2",
+    "lexical": "off"
+  },
+  "promptVersao": "bench-oab-f1-v2",
+  "promptSha256": "392098fe4df4a29d213540957320390f7fc314e4f93011da9f168069c69da0a9",
+  "tiposExcluidos": [
+    "QUESTION",
+    "EXAM_2F",
+    "MODEL_ANSWER"
+  ],
+  "corpus": [
+    {
+      "tipo": "LAW",
+      "documentos": 9717,
+      "usado": true,
+      "ultimaAtualizacao": "2026-12-29T01:06:08.892Z",
+      "hash": "4df7e9f20a1b741a20938e48dfb99f1d"
+    },
+    {
+      "tipo": "QUESTION",
+      "documentos": 4111,
+      "usado": false,
+      "ultimaAtualizacao": "2026-12-14T18:18:17.848Z",
+      "hash": "69e247c39df356344fec81e21358bd0d"
+    },
+    {
+      "tipo": "SUMMARY",
+      "documentos": 3650,
+      "usado": true,
+      "ultimaAtualizacao": "2026-12-29T00:48:56.531Z",
+      "hash": "12b8859848fc982994006f23365cee11"
+    }
+  ],
+  "geradoEm": "2026-12-30T20:27:29.080Z"
+}

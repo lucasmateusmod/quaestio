@@ -1,0 +1,43 @@
+{
+  "benchVersao": "0.1.0",
+  "seladoEm": "2026-11-07T05:04:35.972Z",
+  "arquivos": [
+    {
+      "caminho": "config.json",
+      "sha256": "566719c284d7609e7bbdfdacc0341a35949db2177b5894c4b5fcd91e13f610e7"
+    },
+    {
+      "caminho": "preregistro/preregistro.json",
+      "sha256": "16a56cdf147c8e7aa0469c5cc1cfdc4bb7a1b120f8e12ab55acaf7786fdbd4d1"
+    },
+    {
+      "caminho": "prova.json",
+      "sha256": "5a2fb7170367552ff7b0a1a8812d2c15c63ed189ca115389632013a9f6f2e798"
+    },
+    {
+      "caminho": "respostas/gpt-4.1.jsonl",
+      "sha256": "b6976571b927c082e5d1fa04c144dcefab4c4d2b59fa71157ea140e9433b6285"
+    },
+    {
+      "caminho": "respostas/gpt-4o.jsonl",
+      "sha256": "710f30071ceeb3518d1f2e74b39e22315b871d7afaa27c526b0b2c881201b66e"
+    },
+    {
+      "caminho": "respostas/gpt-5.6-luna.jsonl",
+      "sha256": "313f91f0b778edfa0e8c11a337cb8a4755aeb1b8abbed3e351fe7fc51629e034"
+    },
+    {
+      "caminho": "respostas/gpt-5.6-terra.jsonl",
+      "sha256": "d388c2385f358b742ab5c7c4224bd16bfa882316cb1d662af72df80fff991481"
+    },
+    {
+      "caminho": "respostas/gpt-6-luna_pos-prova.jsonl",
+      "sha256": "d8074195183b53a060aa5bab64e73bbe8d49badd8a5e5dacbc40a0de8dd5c9d2"
+    },
+    {
+      "caminho": "respostas/gpt-6-sol_pos-prova.jsonl",
+      "sha256": "3e43c71beb0323e62ca6b94af5b16e85438cf5643d40ddc21da7008b259b7b0a"
+    }
+  ],
+  "raiz": "c27298cb1de292b0fd8c3c3d98237720964761b0e3c698971936ae18c4bb71a9"
+}

@@ -1,0 +1,21 @@
+{
+  "testadoEm": "2026-12-30T02:23:48.893Z",
+  "resultados": [
+    {
+      "id": "sabia",
+      "modeloPedido": "s5",
+      "chaveEnv": "MARITACA_API_KEY",
+      "chaveDefinida": true,
+      "ok": true,
+      "letra": "B",
+      "formatoValido": true,
+      "modeloServido": "S5",
+      "provedorServido": null,
+      "fingerprint": "fc440e9335f5c008",
+      "tokensEntrada": 502,
+      "tokensSaida": 209,
+      "custoUsd": null,
+      "latenciaMs": 1123
+    }
+  ]
+}

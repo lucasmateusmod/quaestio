@@ -1,0 +1,12 @@
+claude-opus-5.5-low: 10 respostas, 0 erros, 0 sem letra, 0 fora do formato, 0 cortadas, tokens de saída média 282 máx 366, US$ 0.1030, finalização: stop
+claude-sonnet-5.5-low: 10 respostas, 0 erros, 0 sem letra, 0 fora do formato, 0 cortadas, tokens de saída média 482 máx 840, US$ 0.0716, finalização: stop
+gemini-4-argon-low: 10 respostas, 0 erros, 0 sem letra, 0 fora do formato, 0 cortadas, tokens de saída média 220 máx 372, US$ 0.0373, finalização: stop
+glm-5.3-flashx-legal-low: 10 respostas, 0 erros, 0 sem letra, 0 fora do formato, 0 cortadas, tokens de saída média 260 máx 386, US$ 0.0062, finalização: stop
+gpt-6.1-sol-low: 10 respostas, 0 erros, 0 sem letra, 0 fora do formato, 0 cortadas, tokens de saída média 157 máx 248, US$ 0.0299, finalização: stop
+mistral-large-4-low: 10 respostas, 0 erros, 3 sem letra, 3 fora do formato, 3 cortadas, tokens de saída média 3199 máx 4000, US$ 0.0721, finalização: stop/length
+qwen3.8-max-prime-low: 10 respostas, 0 erros, 0 sem letra, 0 fora do formato, 0 cortadas, tokens de saída média 932 máx 2259, US$ 0.1429, finalização: stop
+Total: US$ 0.4630
+
+Mistral repetido com 16.000 tokens em 30/12
+mistral-large-4-low: 10 respostas, 0 erros, 0 sem letra, 0 fora do formato, 0 cortadas, tokens de saída média 5341 máx 13276, US$ 0.1171, finalização: stop
+Total: US$ 0.1171

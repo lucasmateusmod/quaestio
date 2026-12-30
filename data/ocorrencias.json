@@ -1,0 +1,7359 @@
+{
+  "fonte": "Banco do AMICUS: enunciado + comentários + gabarito comentado das questões ativas de Exame; regra de citação de lib/lei-seca-citacoes.ts (versão 2026-11-07.3); só as 10 normas do protocolo (cf, cc, cpc, cp, cpp, clt, ctn, cdc, estatuto-oab, ced)",
+  "ocorrencias": [
+    {
+      "exame": 2,
+      "questao": 1,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:21",
+        "cpc:22",
+        "cpc:23",
+        "cpc:24",
+        "cpc:25"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 2,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:485"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 3,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:829",
+        "cpc:915",
+        "cpc:798",
+        "cpc:774",
+        "cpc:827"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 4,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "cf:7",
+        "clt:2",
+        "clt:3",
+        "clt:29"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 5,
+      "materia": "Processo Civil",
+      "artigos": []
+    },
+    {
+      "exame": 2,
+      "questao": 6,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:23",
+        "cf:30",
+        "cf:24"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 7,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:138",
+        "ctn:126",
+        "ctn:136"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 8,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:146",
+        "ctn:97",
+        "cf:156"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 9,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:133",
+        "ctn:132"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 10,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:186",
+        "ctn:187"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 11,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:32"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 12,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:106",
+        "ctn:108"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 13,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:97"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 14,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:97",
+        "ctn:175",
+        "ctn:108"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 15,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:151",
+        "cf:150",
+        "cf:152"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 16,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:156",
+        "ctn:35",
+        "ctn:36",
+        "ctn:37",
+        "ctn:38",
+        "ctn:39",
+        "ctn:40",
+        "ctn:41",
+        "ctn:42",
+        "cf:150",
+        "ctn:32",
+        "ctn:34"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 18,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:44",
+        "cf:57",
+        "cf:66"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 19,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:97",
+        "cf:102"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 20,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:103-B",
+        "cf:102"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 21,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:84",
+        "cf:12",
+        "cf:102"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 22,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:133",
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 23,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:69",
+        "cf:47",
+        "cf:68",
+        "cf:64"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 24,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:103-A"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 25,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:22"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 26,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:62"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 27,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:127",
+        "cf:129",
+        "cf:52",
+        "cf:84",
+        "cf:131"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 60,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 61,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:43"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 62,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:35",
+        "estatuto-oab:11",
+        "estatuto-oab:12"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 63,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 64,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 65,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:40"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 66,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:22",
+        "ced:49",
+        "ced:51",
+        "ced:50"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 67,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:34",
+        "estatuto-oab:36"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 68,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:15",
+        "estatuto-oab:17"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 69,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 70,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:396-A",
+        "cpp:402",
+        "cpp:404",
+        "cpp:400"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 71,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cf:5",
+        "cpp:593",
+        "cpp:617",
+        "cpp:626"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 72,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:63",
+        "cpp:387",
+        "cpp:67",
+        "cpp:66"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 73,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cp:155",
+        "cp:157",
+        "cpp:384",
+        "cpp:383",
+        "cpp:386",
+        "cpp:617"
+      ]
+    },
+    {
+      "exame": 2,
+      "questao": 74,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:402",
+        "cf:5",
+        "cpp:563",
+        "cpp:564",
+        "cpp:616",
+        "cp:116",
+        "cp:117"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 2,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:10",
+        "clt:448",
+        "cc:610",
+        "cc:626"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 4,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:15",
+        "cp:129",
+        "cp:14",
+        "cp:16"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 5,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:20",
+        "cp:61"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 17,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:62"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 20,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 3,
+      "questao": 24,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cf:12",
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 25,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 3,
+      "questao": 26,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 3,
+      "questao": 27,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:225"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 28,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 3,
+      "questao": 29,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:26"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 31,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:4",
+        "cdc:6",
+        "cdc:37",
+        "cdc:31"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 57,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:22",
+        "estatuto-oab:24"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 58,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "cpc:447",
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 59,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:11",
+        "estatuto-oab:29",
+        "estatuto-oab:30"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 60,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:138"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 61,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:146",
+        "cf:62"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 62,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:150"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 63,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:130"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 64,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:155",
+        "ctn:35",
+        "cf:156"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 65,
+      "materia": "Direito Tributário",
+      "artigos": []
+    },
+    {
+      "exame": 3,
+      "questao": 66,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:150",
+        "ctn:81"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 67,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 3,
+      "questao": 68,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:1030",
+        "cc:1085",
+        "cc:1031"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 69,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 3,
+      "questao": 70,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 3,
+      "questao": 74,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 75,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:236"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 76,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 3,
+      "questao": 77,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 3,
+      "questao": 78,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 3,
+      "questao": 79,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 3,
+      "questao": 80,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:48",
+        "cf:61",
+        "cf:37",
+        "cf:175"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 3,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:59",
+        "cp:61",
+        "cp:29",
+        "cp:68",
+        "cp:62",
+        "cp:63",
+        "cp:64",
+        "cp:65",
+        "cp:66",
+        "cp:67"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 16,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:15",
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 18,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": [
+        "cf:7",
+        "clt:428"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 19,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 4,
+      "questao": 23,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 4,
+      "questao": 24,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:225"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 27,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:4",
+        "cc:422",
+        "cdc:51",
+        "cc:187",
+        "cdc:6",
+        "cdc:30"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 28,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:6",
+        "cc:478",
+        "cc:479",
+        "cc:480"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 40,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 41,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:6"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 42,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 47,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:34",
+        "estatuto-oab:38",
+        "estatuto-oab:37"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 48,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:15",
+        "estatuto-oab:16"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 49,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 50,
+      "materia": "Ética Profissional",
+      "artigos": []
+    },
+    {
+      "exame": 4,
+      "questao": 51,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 52,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:58"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 53,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:10"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 54,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:25"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 55,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:28"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 56,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:34"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 57,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:151"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 58,
+      "materia": "Direito Tributário",
+      "artigos": []
+    },
+    {
+      "exame": 4,
+      "questao": 59,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:96",
+        "cpp:104",
+        "cpp:107",
+        "cpp:111"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 60,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:710",
+        "cc:653",
+        "cc:693",
+        "cc:722"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 61,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:698",
+        "cc:474",
+        "cc:475",
+        "cc:521",
+        "cc:522",
+        "cc:523",
+        "cc:524",
+        "cc:525",
+        "cc:526",
+        "cc:527",
+        "cc:528"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 62,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:897"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 63,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:1081",
+        "cc:1082",
+        "cc:1083",
+        "cc:1084"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 64,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 4,
+      "questao": 68,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 4,
+      "questao": 69,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 4,
+      "questao": 70,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 4,
+      "questao": 71,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 4,
+      "questao": 72,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 4,
+      "questao": 73,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 76,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:482",
+        "clt:484"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 77,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:44"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 78,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:193"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 79,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:345",
+        "cpc:344",
+        "cpc:335",
+        "cpc:117"
+      ]
+    },
+    {
+      "exame": 4,
+      "questao": 80,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:775",
+        "cpc:998",
+        "cpc:122",
+        "cpc:200",
+        "cpc:485"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 17,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 5,
+      "questao": 20,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 5,
+      "questao": 21,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:21"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 22,
+      "materia": "Direito Ambiental",
+      "artigos": []
+    },
+    {
+      "exame": 5,
+      "questao": 25,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:49",
+        "cdc:18",
+        "cdc:20"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 26,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:18"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 27,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 5,
+      "questao": 37,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 5,
+      "questao": 38,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 39,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "cpc:937"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 40,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "cpc:189",
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 41,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:5",
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 42,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 43,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 44,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:34"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 45,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7",
+        "estatuto-oab:6",
+        "estatuto-oab:2"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 46,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:17",
+        "ced:14"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 51,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:106"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 52,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:155"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 53,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:113"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 54,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:144",
+        "cf:150"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 55,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:1073",
+        "cc:1072"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 56,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 5,
+      "questao": 57,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:973",
+        "cc:1011",
+        "cc:974"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 58,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:990",
+        "cc:986",
+        "cc:987",
+        "cc:988",
+        "cc:989"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 59,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 5,
+      "questao": 63,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 64,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 5,
+      "questao": 65,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37",
+        "cc:206",
+        "cc:205"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 66,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 67,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cc:98"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 71,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:138",
+        "cp:339",
+        "cp:340",
+        "cp:342"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 72,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:562",
+        "cpc:481",
+        "cpc:554"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 73,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:801",
+        "cpc:798",
+        "cpc:800",
+        "cpc:783",
+        "cpc:803",
+        "cpc:787"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 74,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:967",
+        "cpc:114",
+        "cpc:116"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 75,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:325",
+        "cpc:292",
+        "cpc:326"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 76,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:24",
+        "cp:155",
+        "cpp:301"
+      ]
+    },
+    {
+      "exame": 5,
+      "questao": 77,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:515",
+        "cpc:512",
+        "cpc:509"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 2,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:337-B",
+        "cp:109",
+        "cp:110"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 16,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 6,
+      "questao": 18,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:25"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 19,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:23"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 20,
+      "materia": "Direito Ambiental",
+      "artigos": []
+    },
+    {
+      "exame": 6,
+      "questao": 23,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:40"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 24,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:26",
+        "cdc:18",
+        "cdc:49"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 26,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 6,
+      "questao": 34,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 6,
+      "questao": 35,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7",
+        "estatuto-oab:1"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 36,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:58"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 37,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:39",
+        "ced:5"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 46,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:767"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 47,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:184"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 48,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:151"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 49,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:149-A",
+        "cf:147",
+        "cf:154"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 50,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:151",
+        "ctn:173"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 51,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 6,
+      "questao": 52,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 6,
+      "questao": 54,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 6,
+      "questao": 56,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 6,
+      "questao": 57,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:217",
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 58,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:40"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 59,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 6,
+      "questao": 60,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 61,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cc:103",
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 64,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "cf:7"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 65,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "cf:7",
+        "clt:611-A"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 66,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:278",
+        "cpc:287",
+        "cpc:104",
+        "cpc:286",
+        "cpc:281"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 67,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:73",
+        "cp:61",
+        "cp:121",
+        "cp:20"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 68,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:144",
+        "cpc:145",
+        "cpc:146",
+        "cpc:140",
+        "cpc:143",
+        "cpc:370"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 69,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:486",
+        "cpc:485",
+        "cpc:1003",
+        "cpc:64",
+        "cpc:338",
+        "cpc:339"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 70,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:81",
+        "cp:78"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 71,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:252",
+        "cpc:253",
+        "cpc:246",
+        "cpc:247",
+        "cpc:255"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 76,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:7",
+        "cc:6"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 77,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:128"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 78,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:103-A",
+        "cf:102"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 79,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:103-A",
+        "cf:52",
+        "cf:97",
+        "cpc:949"
+      ]
+    },
+    {
+      "exame": 6,
+      "questao": 80,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 1,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:5",
+        "cp:7"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 5,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1816",
+        "cc:1851",
+        "cc:1852",
+        "cc:1804",
+        "cc:1819"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 14,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 7,
+      "questao": 15,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 7,
+      "questao": 16,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 7,
+      "questao": 17,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:21"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 18,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:225"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 21,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:24",
+        "cdc:23",
+        "cdc:25",
+        "cdc:51"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 22,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:49",
+        "cdc:18",
+        "cdc:26",
+        "cdc:30",
+        "cdc:35",
+        "cdc:50"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 31,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 7,
+      "questao": 32,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:10",
+        "estatuto-oab:15"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 33,
+      "materia": "Ética Profissional",
+      "artigos": []
+    },
+    {
+      "exame": 7,
+      "questao": 34,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "cf:131",
+        "cf:134"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 41,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:852-H",
+        "clt:852-B",
+        "clt:895",
+        "clt:852-A"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 42,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:195",
+        "clt:190"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 43,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:196",
+        "cpp:186",
+        "cf:5",
+        "cpp:192",
+        "cpp:185"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 44,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:150"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 45,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:156",
+        "ctn:174",
+        "ctn:173",
+        "ctn:150",
+        "ctn:171"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 46,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:133"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 47,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 7,
+      "questao": 48,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 7,
+      "questao": 49,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 7,
+      "questao": 51,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cc:102",
+        "cc:98"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 53,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 54,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 7,
+      "questao": 55,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:5",
+        "cpc:1072",
+        "cc:1431",
+        "cpc:22"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 58,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:462",
+        "clt:2"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 59,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:501",
+        "clt:502"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 60,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:496"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 61,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:29",
+        "cp:180",
+        "cp:348",
+        "cp:349"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 62,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:79",
+        "cpc:81"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 63,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:515",
+        "cpc:784",
+        "cpc:828",
+        "cpc:774",
+        "cpc:783",
+        "cpc:509"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 64,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cdc:81",
+        "cdc:103"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 65,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:967",
+        "cpc:966"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 70,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:103"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 71,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:81"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 72,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 73,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:60"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 74,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:12",
+        "cf:104",
+        "cf:87"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 75,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:22"
+      ]
+    },
+    {
+      "exame": 7,
+      "questao": 76,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:104"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 5,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 8,
+      "questao": 13,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": [
+        "cc:4"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 14,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "clt:352",
+        "clt:354"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 15,
+      "materia": "Direito Ambiental",
+      "artigos": []
+    },
+    {
+      "exame": 8,
+      "questao": 16,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:109"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 19,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:3",
+        "cdc:51",
+        "cdc:54",
+        "cdc:81",
+        "cdc:82",
+        "cdc:84"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 20,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:12",
+        "cdc:13"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 25,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 8,
+      "questao": 28,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 8,
+      "questao": 29,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:34",
+        "estatuto-oab:36",
+        "estatuto-oab:32"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 30,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 8,
+      "questao": 31,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:54"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 36,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:843"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 37,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:163",
+        "cpp:581",
+        "cpp:609",
+        "cpp:639"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 38,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:310",
+        "cpp:321",
+        "cp:316",
+        "cf:5",
+        "cpp:654",
+        "cf:53",
+        "cpp:621"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 39,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:155",
+        "cf:156",
+        "cf:154"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 40,
+      "materia": "Direito Tributário",
+      "artigos": []
+    },
+    {
+      "exame": 8,
+      "questao": 41,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:165",
+        "ctn:166",
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 42,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:145",
+        "ctn:166"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 43,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 8,
+      "questao": 45,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 46,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 8,
+      "questao": 47,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:30"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 48,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 49,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:173"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 52,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "cf:7",
+        "clt:457",
+        "clt:458"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 53,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:165",
+        "cf:8",
+        "clt:487",
+        "clt:391-A"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 54,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:2",
+        "clt:3",
+        "cf:7"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 55,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cf:5",
+        "cp:1",
+        "cp:157",
+        "cpp:386"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 56,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cf:84",
+        "cp:107",
+        "cf:48",
+        "cf:21",
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 57,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:509",
+        "cpc:524",
+        "cpc:966"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 58,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:343",
+        "cpc:125",
+        "cpc:130",
+        "cpc:338",
+        "cpc:339"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 59,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:62",
+        "cpc:47",
+        "cpc:64",
+        "cpc:65",
+        "cpc:63"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 60,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:14",
+        "cp:155",
+        "cp:157"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 63,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:95",
+        "cf:93",
+        "cf:40"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 64,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:102",
+        "cf:105"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 65,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:61"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 66,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:61",
+        "cf:64",
+        "cf:65"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 67,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:40",
+        "cf:61",
+        "cf:69",
+        "cf:2"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 68,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:103-A"
+      ]
+    },
+    {
+      "exame": 8,
+      "questao": 69,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:29",
+        "cf:14"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 1,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:475"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 3,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 9,
+      "questao": 4,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37",
+        "cf:173"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 10,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:30",
+        "cpp:38",
+        "cf:129",
+        "cf:5",
+        "cpp:29",
+        "cp:129",
+        "cpp:31"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 11,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 9,
+      "questao": 12,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 9,
+      "questao": 13,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:23"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 14,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:5",
+        "cf:97",
+        "cpp:654",
+        "cf:142"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 15,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:103",
+        "cf:22"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 17,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:37",
+        "cdc:31",
+        "cdc:30"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 18,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:2",
+        "cdc:3",
+        "cdc:6",
+        "cdc:30",
+        "cc:478"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 24,
+      "materia": "Ética Profissional",
+      "artigos": []
+    },
+    {
+      "exame": 9,
+      "questao": 25,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:11",
+        "estatuto-oab:8"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 26,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:17"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 27,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:34"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 28,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:34",
+        "ced:21"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 31,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:880",
+        "clt:878",
+        "clt:841"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 32,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "cf:100",
+        "clt:768",
+        "cf:173"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 33,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cf:129"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 34,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:153"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 35,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:991",
+        "cc:992",
+        "cc:993",
+        "cc:994",
+        "cc:995",
+        "cc:996",
+        "cc:1052",
+        "cc:1087"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 36,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:1052",
+        "cc:1087",
+        "cc:1055",
+        "cc:1009",
+        "cc:1053",
+        "cc:1004",
+        "cc:1058"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 37,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:150",
+        "cf:155"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 38,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:145",
+        "cf:175"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 39,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cpc:485",
+        "cc:474",
+        "cpc:560",
+        "cpc:539",
+        "cpc:540",
+        "cpc:541",
+        "cpc:542",
+        "cpc:543",
+        "cpc:544",
+        "cpc:545",
+        "cpc:546",
+        "cpc:547",
+        "cpc:548",
+        "cpc:549"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 42,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 43,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 9,
+      "questao": 44,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:31",
+        "cf:71",
+        "cf:74"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 47,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:71"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 48,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:496"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 49,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:485"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 50,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:130",
+        "cpc:338",
+        "cpc:339",
+        "cpc:125",
+        "cpc:682",
+        "cpc:683",
+        "cpc:684",
+        "cpc:685",
+        "cpc:686",
+        "cpc:119",
+        "cpc:128"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 51,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:969",
+        "cpc:974",
+        "cpc:968",
+        "cpc:967",
+        "cpc:966",
+        "cpc:975"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 52,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cf:102",
+        "cpc:1035"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 53,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:515",
+        "cpc:525",
+        "cpc:919"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 54,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:20",
+        "cp:21",
+        "cp:73"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 56,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1829",
+        "cc:1834",
+        "cc:1835",
+        "cc:1667",
+        "cc:1658"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 57,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:505",
+        "cc:513",
+        "cc:521",
+        "cc:520"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 58,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:22"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 59,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:51",
+        "cf:52",
+        "cf:49"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 60,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:103",
+        "cf:52",
+        "cf:97"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 61,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:14"
+      ]
+    },
+    {
+      "exame": 9,
+      "questao": 62,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:199",
+        "cf:200"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 4,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1967",
+        "cc:1609",
+        "cc:1845",
+        "cc:1846",
+        "cc:1610"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 7,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 10,
+      "questao": 9,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 10,
+      "questao": 10,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 10,
+      "questao": 11,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cf:12"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 12,
+      "materia": "Direito Ambiental",
+      "artigos": []
+    },
+    {
+      "exame": 10,
+      "questao": 15,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:84"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 16,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:7",
+        "cdc:25",
+        "cpc:114",
+        "cc:275",
+        "cdc:14",
+        "cdc:39"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 23,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:4"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 26,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:836",
+        "cpc:674",
+        "clt:884",
+        "clt:855-A"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 27,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:800",
+        "clt:897",
+        "clt:893",
+        "clt:799",
+        "clt:895"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 28,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:414",
+        "cpp:416"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 29,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:28",
+        "cp:107",
+        "cp:109"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 30,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 10,
+      "questao": 31,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:150"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 32,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:62"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 33,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:145",
+        "cf:154",
+        "cf:147"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 34,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 10,
+      "questao": 36,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 10,
+      "questao": 37,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 38,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 10,
+      "questao": 39,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:216",
+        "ctn:78",
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 40,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 10,
+      "questao": 41,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 42,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:231",
+        "cpc:224"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 43,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:845",
+        "cpc:839",
+        "cpc:846",
+        "cpc:852"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 44,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:75",
+        "cpc:76",
+        "cpc:72",
+        "cpc:73"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 45,
+      "materia": "Processo Civil",
+      "artigos": []
+    },
+    {
+      "exame": 10,
+      "questao": 46,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:554",
+        "cpc:555",
+        "cpc:556",
+        "cpc:560",
+        "cpc:567"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 47,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:485",
+        "cpc:486",
+        "cpc:502",
+        "cpc:286",
+        "cpc:337"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 48,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:218",
+        "cp:215",
+        "cp:213",
+        "cp:217-A"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 49,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:23",
+        "cp:18",
+        "cp:13"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 50,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:60"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 51,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:17"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 52,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 53,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:102",
+        "cf:109"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 54,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:62"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 55,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:24"
+      ]
+    },
+    {
+      "exame": 10,
+      "questao": 56,
+      "materia": "Direito Constitucional",
+      "artigos": []
+    },
+    {
+      "exame": 10,
+      "questao": 70,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 3,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cdc:42",
+        "cc:187",
+        "cc:186",
+        "cc:927"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 4,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 5,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 6,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 7,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 8,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 10,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:60",
+        "cf:225",
+        "cf:84",
+        "cf:2"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 13,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:211",
+        "cf:210",
+        "cf:207",
+        "cf:209"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 14,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:14",
+        "cdc:27",
+        "cdc:26",
+        "cdc:2",
+        "cdc:3"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 18,
+      "materia": "Ética Profissional",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 19,
+      "materia": "Ética Profissional",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 20,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:22"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 21,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:19"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 22,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:49",
+        "ced:50"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 23,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:3"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 24,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 25,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 26,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:1094",
+        "cc:1096",
+        "cc:1095"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 27,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:150",
+        "cf:153"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 28,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:150",
+        "cf:155"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 29,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:158"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 30,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:155",
+        "cf:158"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 31,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 33,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 34,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 35,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 36,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:428"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 37,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:462",
+        "clt:2"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 38,
+      "materia": "Direito Penal",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 39,
+      "materia": "Processo Civil",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 40,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:341",
+        "cpc:72"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 41,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:55",
+        "cpc:56",
+        "cpc:337"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 42,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:7"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 43,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:121",
+        "cp:61",
+        "cp:30",
+        "cp:29"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 44,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:184"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 45,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:103",
+        "cf:103-A"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 46,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:182"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 47,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:102",
+        "cf:103-A",
+        "cf:105"
+      ]
+    },
+    {
+      "exame": 11,
+      "questao": 48,
+      "materia": "Direito Constitucional",
+      "artigos": []
+    },
+    {
+      "exame": 11,
+      "questao": 49,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:103"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 2,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:19",
+        "cc:18",
+        "cc:12",
+        "cc:17"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 3,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:225",
+        "cf:20",
+        "cf:26"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 4,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:25",
+        "cf:4",
+        "cf:24",
+        "cf:30",
+        "cf:158"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 5,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 12,
+      "questao": 6,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 12,
+      "questao": 7,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 12,
+      "questao": 8,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:23",
+        "cf:24",
+        "cf:35"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 9,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:105",
+        "cf:102"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 10,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:12",
+        "cf:14"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 11,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:103"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 12,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:207",
+        "cf:206"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 16,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:14"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 17,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:25"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 18,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:109"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 19,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 12,
+      "questao": 20,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 12,
+      "questao": 21,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 12,
+      "questao": 22,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 12,
+      "questao": 23,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:130"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 24,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:118"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 25,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:155",
+        "cf:152",
+        "cf:158"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 26,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:151",
+        "cf:156",
+        "cf:150",
+        "cf:152"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 27,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:41"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 28,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 29,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:173"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 30,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:343"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 31,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:1004",
+        "cpc:203",
+        "cpc:1009",
+        "cpc:998",
+        "cpc:485"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 32,
+      "materia": "Processo Civil",
+      "artigos": []
+    },
+    {
+      "exame": 12,
+      "questao": 33,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:784",
+        "cpc:515",
+        "cpc:513"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 34,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:344",
+        "cpc:345",
+        "cpc:545",
+        "cpc:544",
+        "cpc:546"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 35,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:240",
+        "cpc:485",
+        "cpc:109",
+        "cc:397"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 36,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1250",
+        "cc:1249",
+        "cc:1251",
+        "cc:1252"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 37,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:217-A",
+        "cp:20",
+        "cp:21"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 38,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:25",
+        "cc:30",
+        "cc:39",
+        "cc:1571"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 39,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:291",
+        "cc:295",
+        "cc:296",
+        "cc:294"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 40,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:448",
+        "cc:449",
+        "cc:450"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 41,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1369",
+        "cc:1371",
+        "cc:1372",
+        "cc:1373"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 42,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 12,
+      "questao": 43,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:53"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 1,
+      "materia": "Direito Ambiental",
+      "artigos": []
+    },
+    {
+      "exame": 13,
+      "questao": 2,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 3,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 13,
+      "questao": 4,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 13,
+      "questao": 5,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:149",
+        "cf:145",
+        "cf:148"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 6,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cf:222",
+        "cf:199",
+        "cf:192",
+        "cf:172"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 7,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 8,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cp:106",
+        "cpp:60",
+        "cpp:49",
+        "cpp:50",
+        "cp:107"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 11,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:789",
+        "clt:790"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 13,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "cpc:321",
+        "cpc:485"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 14,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:58"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 15,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:30",
+        "estatuto-oab:28"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 16,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 17,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 13,
+      "questao": 18,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 13,
+      "questao": 19,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 13,
+      "questao": 20,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 13,
+      "questao": 21,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 13,
+      "questao": 22,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:5",
+        "cf:184"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 23,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 13,
+      "questao": 24,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:141",
+        "cpc:485",
+        "cpc:337",
+        "cpc:148",
+        "cpc:145",
+        "cpc:78"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 25,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:614"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 26,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:1028",
+        "cf:105",
+        "cpc:1027",
+        "cf:102"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 27,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:48",
+        "cpc:617"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 28,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:18",
+        "cp:23",
+        "cp:25",
+        "cp:74"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 29,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:365",
+        "cpc:362",
+        "cpc:364",
+        "cpc:361"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 30,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cf:5",
+        "cp:2"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 31,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:589",
+        "cc:588"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 32,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:287",
+        "cc:296",
+        "cc:288",
+        "cc:654",
+        "cc:294"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 33,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:157",
+        "cc:145",
+        "cc:147",
+        "cc:138",
+        "cc:139",
+        "cc:151",
+        "cc:152",
+        "cc:171"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 34,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:948",
+        "cc:935"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 35,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1345",
+        "cc:1245"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 36,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:18"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 37,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:14"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 38,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:108",
+        "cf:109"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 39,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:80",
+        "cf:81"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 40,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:84",
+        "cf:73"
+      ]
+    },
+    {
+      "exame": 13,
+      "questao": 41,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:103"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 1,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 14,
+      "questao": 2,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 14,
+      "questao": 3,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:109"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 4,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 14,
+      "questao": 5,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:5",
+        "estatuto-oab:34"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 6,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:36"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 7,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 8,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:34",
+        "estatuto-oab:28",
+        "estatuto-oab:38"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 9,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:28"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 10,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 11,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7",
+        "estatuto-oab:3",
+        "estatuto-oab:34",
+        "estatuto-oab:36"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 12,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:24"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 13,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:39"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 14,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:215",
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 15,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 14,
+      "questao": 16,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:174",
+        "cf:173"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 17,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "ctn:78",
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 18,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:178",
+        "cpc:179",
+        "cpc:180"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 19,
+      "materia": "Processo Civil",
+      "artigos": []
+    },
+    {
+      "exame": 14,
+      "questao": 20,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:150",
+        "cf:153"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 21,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:195",
+        "cf:153",
+        "cf:150"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 22,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:125"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 23,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:113",
+        "cpc:116",
+        "cpc:55",
+        "cpc:114"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 24,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cf:62",
+        "cf:5",
+        "cp:1",
+        "cf:61"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 25,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1402",
+        "cc:1403",
+        "cc:1406"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 26,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:352",
+        "cc:335",
+        "cpc:539",
+        "cc:356"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 27,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1755",
+        "cc:1759",
+        "cc:1758",
+        "cc:1757"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 28,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:22",
+        "cc:25",
+        "cc:26",
+        "cc:38"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 29,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:725",
+        "cc:724",
+        "cc:727",
+        "cc:723"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 30,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:157",
+        "cc:151",
+        "cc:178"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 31,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 32,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:34",
+        "cf:35",
+        "cf:36"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 33,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:136",
+        "cf:137",
+        "cf:138"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 34,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:66"
+      ]
+    },
+    {
+      "exame": 14,
+      "questao": 35,
+      "materia": "Direito Constitucional",
+      "artigos": []
+    },
+    {
+      "exame": 15,
+      "questao": 1,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:28",
+        "cf:95"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 2,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:4",
+        "estatuto-oab:31"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 3,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:22",
+        "estatuto-oab:26"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 4,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:16"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 5,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 15,
+      "questao": 6,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 15,
+      "questao": 7,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 8,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 9,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 11,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 15,
+      "questao": 12,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 15,
+      "questao": 13,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 15,
+      "questao": 14,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:784",
+        "cpc:786",
+        "cpc:924",
+        "cpc:82",
+        "cpc:85",
+        "cpc:829",
+        "cpc:806"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 15,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:69",
+        "cp:70",
+        "cp:71"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 16,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:485",
+        "cpc:487",
+        "cpc:373",
+        "cpc:17"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 17,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:175",
+        "ctn:142",
+        "ctn:151",
+        "ctn:156"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 18,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:151",
+        "ctn:206"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 19,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:146"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 20,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1725",
+        "cc:1523",
+        "cc:1723",
+        "cc:1694",
+        "cc:1695",
+        "cc:1644"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 21,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1660",
+        "cc:187",
+        "cc:186",
+        "cc:50",
+        "cpc:133",
+        "cdc:28"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 22,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:259",
+        "cc:475",
+        "cc:265"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 23,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1973"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 24,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1216",
+        "cc:1214"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 28,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:62",
+        "cf:167"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 29,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:103-A",
+        "cf:103"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 30,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:103-B",
+        "cf:90",
+        "cf:91"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 52,
+      "materia": "Direito Ambiental",
+      "artigos": []
+    },
+    {
+      "exame": 15,
+      "questao": 75,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:17",
+        "ced:12"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 76,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:43"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 77,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:64",
+        "estatuto-oab:63"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 78,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:34",
+        "cf:127"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 79,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:20"
+      ]
+    },
+    {
+      "exame": 15,
+      "questao": 80,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:70"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 2,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 16,
+      "questao": 3,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:1181",
+        "cpc:418",
+        "cc:1180",
+        "cc:1188",
+        "cc:1179",
+        "cc:1177"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 4,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 16,
+      "questao": 8,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:15"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 9,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:49",
+        "cf:84"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 10,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 16,
+      "questao": 11,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:4",
+        "cdc:107"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 13,
+      "materia": "Filosofia do Direito",
+      "artigos": [
+        "cpc:126"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 14,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 16,
+      "questao": 17,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1806",
+        "cc:1810",
+        "cc:1811"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 27,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 16,
+      "questao": 28,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 16,
+      "questao": 29,
+      "materia": "Direito Ambiental",
+      "artigos": []
+    },
+    {
+      "exame": 16,
+      "questao": 30,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 16,
+      "questao": 67,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:150",
+        "ctn:111",
+        "ctn:178",
+        "ctn:175"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 68,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:163"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 69,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:185"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 70,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:3"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 71,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 72,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:34"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 73,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:34"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 74,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:852-A"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 75,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:12",
+        "cpp:39",
+        "cpp:395",
+        "cpp:5",
+        "estatuto-oab:7",
+        "cpp:17",
+        "cpp:28"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 76,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:92",
+        "cp:116"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 77,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cf:109",
+        "cpp:76"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 78,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:311"
+      ]
+    },
+    {
+      "exame": 16,
+      "questao": 79,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:593",
+        "cpp:581"
+      ]
+    },
+    {
+      "exame": 17,
+      "questao": 11,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:914",
+        "cpc:525",
+        "cpc:919"
+      ]
+    },
+    {
+      "exame": 17,
+      "questao": 15,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 17,
+      "questao": 16,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 17,
+      "questao": 29,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 17,
+      "questao": 30,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cf:12"
+      ]
+    },
+    {
+      "exame": 17,
+      "questao": 31,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 17,
+      "questao": 32,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 17,
+      "questao": 33,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:3",
+        "cdc:6",
+        "cpc:396",
+        "cpc:397",
+        "cpc:398",
+        "cpc:399",
+        "cpc:400",
+        "cdc:53"
+      ]
+    },
+    {
+      "exame": 17,
+      "questao": 44,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 17,
+      "questao": 71,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:151",
+        "ctn:206"
+      ]
+    },
+    {
+      "exame": 17,
+      "questao": 72,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:135"
+      ]
+    },
+    {
+      "exame": 17,
+      "questao": 73,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:178",
+        "cf:150",
+        "ctn:97"
+      ]
+    },
+    {
+      "exame": 17,
+      "questao": 74,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "ced:44"
+      ]
+    },
+    {
+      "exame": 17,
+      "questao": 75,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 17,
+      "questao": 76,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:1025",
+        "cc:1023",
+        "cc:1003"
+      ]
+    },
+    {
+      "exame": 17,
+      "questao": 77,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cpc:700"
+      ]
+    },
+    {
+      "exame": 17,
+      "questao": 79,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:790"
+      ]
+    },
+    {
+      "exame": 17,
+      "questao": 80,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:18",
+        "cpp:17",
+        "cpp:28"
+      ]
+    },
+    {
+      "exame": 18,
+      "questao": 17,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 18,
+      "questao": 18,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 18,
+      "questao": 32,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 18,
+      "questao": 33,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cf:105",
+        "cf:109"
+      ]
+    },
+    {
+      "exame": 18,
+      "questao": 34,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": [
+        "cp:140",
+        "cp:147"
+      ]
+    },
+    {
+      "exame": 18,
+      "questao": 35,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:40",
+        "cdc:20",
+        "cdc:39"
+      ]
+    },
+    {
+      "exame": 18,
+      "questao": 45,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 18,
+      "questao": 46,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:5",
+        "cf:109"
+      ]
+    },
+    {
+      "exame": 18,
+      "questao": 47,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 18,
+      "questao": 75,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cpc:183",
+        "ctn:7"
+      ]
+    },
+    {
+      "exame": 18,
+      "questao": 76,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:106",
+        "ctn:144"
+      ]
+    },
+    {
+      "exame": 18,
+      "questao": 77,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:153",
+        "cf:150"
+      ]
+    },
+    {
+      "exame": 18,
+      "questao": 78,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:150",
+        "ctn:175",
+        "ctn:178"
+      ]
+    },
+    {
+      "exame": 18,
+      "questao": 79,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 18,
+      "questao": 80,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 19,
+      "questao": 19,
+      "materia": "Filosofia do Direito",
+      "artigos": [
+        "cc:1723"
+      ]
+    },
+    {
+      "exame": 19,
+      "questao": 20,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 19,
+      "questao": 34,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 19,
+      "questao": 35,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 19,
+      "questao": 36,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": [
+        "cc:5"
+      ]
+    },
+    {
+      "exame": 19,
+      "questao": 37,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:19",
+        "cdc:12"
+      ]
+    },
+    {
+      "exame": 19,
+      "questao": 48,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cc:187"
+      ]
+    },
+    {
+      "exame": 19,
+      "questao": 49,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 19,
+      "questao": 50,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:3"
+      ]
+    },
+    {
+      "exame": 19,
+      "questao": 79,
+      "materia": "Direito Tributário",
+      "artigos": []
+    },
+    {
+      "exame": 19,
+      "questao": 80,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:156",
+        "cf:155"
+      ]
+    },
+    {
+      "exame": 20,
+      "questao": 21,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 20,
+      "questao": 22,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 20,
+      "questao": 36,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:22"
+      ]
+    },
+    {
+      "exame": 20,
+      "questao": 37,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:21",
+        "cpc:23",
+        "cpc:961",
+        "cpc:964"
+      ]
+    },
+    {
+      "exame": 20,
+      "questao": 38,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 20,
+      "questao": 39,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:14",
+        "cdc:2",
+        "cdc:4",
+        "cc:730",
+        "cc:756",
+        "cc:734"
+      ]
+    },
+    {
+      "exame": 20,
+      "questao": 51,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 20,
+      "questao": 52,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 20,
+      "questao": 53,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 21,
+      "questao": 23,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 21,
+      "questao": 24,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 21,
+      "questao": 38,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 21,
+      "questao": 39,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 21,
+      "questao": 40,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 21,
+      "questao": 41,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:39",
+        "cdc:56",
+        "cdc:57"
+      ]
+    },
+    {
+      "exame": 21,
+      "questao": 54,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 21,
+      "questao": 55,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 21,
+      "questao": 56,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 22,
+      "questao": 25,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 22,
+      "questao": 26,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 22,
+      "questao": 40,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cf:5",
+        "cf:102"
+      ]
+    },
+    {
+      "exame": 22,
+      "questao": 41,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cf:12"
+      ]
+    },
+    {
+      "exame": 22,
+      "questao": 42,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 22,
+      "questao": 43,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:6",
+        "cdc:31",
+        "cdc:46",
+        "cc:113",
+        "cc:422",
+        "cc:138"
+      ]
+    },
+    {
+      "exame": 22,
+      "questao": 57,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 22,
+      "questao": 58,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:105"
+      ]
+    },
+    {
+      "exame": 22,
+      "questao": 59,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 23,
+      "questao": 27,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 23,
+      "questao": 28,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 23,
+      "questao": 42,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 23,
+      "questao": 43,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 23,
+      "questao": 44,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 23,
+      "questao": 45,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:51"
+      ]
+    },
+    {
+      "exame": 23,
+      "questao": 60,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 23,
+      "questao": 61,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cc:1696",
+        "cpc:528"
+      ]
+    },
+    {
+      "exame": 24,
+      "questao": 29,
+      "materia": "Filosofia do Direito",
+      "artigos": [
+        "cf:1"
+      ]
+    },
+    {
+      "exame": 24,
+      "questao": 30,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 24,
+      "questao": 44,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:961"
+      ]
+    },
+    {
+      "exame": 24,
+      "questao": 45,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:23"
+      ]
+    },
+    {
+      "exame": 24,
+      "questao": 46,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 24,
+      "questao": 47,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:18",
+        "cdc:12"
+      ]
+    },
+    {
+      "exame": 24,
+      "questao": 62,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 24,
+      "questao": 63,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:231"
+      ]
+    },
+    {
+      "exame": 25,
+      "questao": 31,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 25,
+      "questao": 32,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 25,
+      "questao": 46,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 25,
+      "questao": 47,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 25,
+      "questao": 48,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": [
+        "cc:1637"
+      ]
+    },
+    {
+      "exame": 25,
+      "questao": 49,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:14",
+        "cdc:12",
+        "cdc:7",
+        "cdc:25"
+      ]
+    },
+    {
+      "exame": 25,
+      "questao": 64,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 25,
+      "questao": 65,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 26,
+      "questao": 33,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 26,
+      "questao": 34,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 26,
+      "questao": 48,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 26,
+      "questao": 49,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 26,
+      "questao": 50,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 26,
+      "questao": 51,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:30",
+        "cdc:37",
+        "cdc:81",
+        "cdc:51"
+      ]
+    },
+    {
+      "exame": 26,
+      "questao": 66,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 26,
+      "questao": 67,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:109"
+      ]
+    },
+    {
+      "exame": 27,
+      "questao": 37,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 27,
+      "questao": 38,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 27,
+      "questao": 50,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 27,
+      "questao": 51,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 27,
+      "questao": 52,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 27,
+      "questao": 53,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:81",
+        "cdc:95",
+        "cdc:97",
+        "cdc:98",
+        "cdc:103",
+        "cdc:100"
+      ]
+    },
+    {
+      "exame": 27,
+      "questao": 68,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 27,
+      "questao": 69,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 28,
+      "questao": 39,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 28,
+      "questao": 40,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 28,
+      "questao": 52,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 28,
+      "questao": 53,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:27",
+        "cpc:28",
+        "cpc:26",
+        "cpc:237",
+        "cf:105",
+        "cpc:36",
+        "cpc:960",
+        "cpc:961",
+        "cpc:962",
+        "cpc:963",
+        "cpc:964",
+        "cpc:965",
+        "cpc:29",
+        "cpc:30"
+      ]
+    },
+    {
+      "exame": 28,
+      "questao": 54,
+      "materia": "Direito Ambiental",
+      "artigos": []
+    },
+    {
+      "exame": 28,
+      "questao": 55,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:6",
+        "cdc:39",
+        "cdc:51",
+        "cdc:46"
+      ]
+    },
+    {
+      "exame": 28,
+      "questao": 71,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 28,
+      "questao": 72,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 29,
+      "questao": 41,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 29,
+      "questao": 42,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 29,
+      "questao": 55,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cf:109",
+        "cpc:53",
+        "cpc:28"
+      ]
+    },
+    {
+      "exame": 29,
+      "questao": 56,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": []
+    },
+    {
+      "exame": 29,
+      "questao": 57,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:3",
+        "cdc:12",
+        "cdc:2",
+        "cdc:4",
+        "cdc:13"
+      ]
+    },
+    {
+      "exame": 29,
+      "questao": 73,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 29,
+      "questao": 74,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 30,
+      "questao": 43,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 30,
+      "questao": 44,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 30,
+      "questao": 57,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 30,
+      "questao": 58,
+      "materia": "Direito Ambiental",
+      "artigos": []
+    },
+    {
+      "exame": 30,
+      "questao": 59,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:81",
+        "cdc:99",
+        "cdc:97",
+        "cdc:98"
+      ]
+    },
+    {
+      "exame": 30,
+      "questao": 75,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 30,
+      "questao": 76,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 31,
+      "questao": 45,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 31,
+      "questao": 46,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 31,
+      "questao": 58,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cf:4"
+      ]
+    },
+    {
+      "exame": 31,
+      "questao": 59,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:25",
+        "cpc:63",
+        "cf:5",
+        "cpc:21",
+        "cpc:23"
+      ]
+    },
+    {
+      "exame": 31,
+      "questao": 60,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:225"
+      ]
+    },
+    {
+      "exame": 31,
+      "questao": 61,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:7",
+        "cdc:25",
+        "cdc:30",
+        "cdc:35",
+        "cdc:51"
+      ]
+    },
+    {
+      "exame": 31,
+      "questao": 77,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 31,
+      "questao": 78,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:220"
+      ]
+    },
+    {
+      "exame": 32,
+      "questao": 47,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 32,
+      "questao": 48,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 32,
+      "questao": 60,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:963",
+        "cpc:960",
+        "cpc:961",
+        "cpc:962",
+        "cpc:964",
+        "cpc:965"
+      ]
+    },
+    {
+      "exame": 32,
+      "questao": 61,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 32,
+      "questao": 62,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:24",
+        "cf:30"
+      ]
+    },
+    {
+      "exame": 32,
+      "questao": 79,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 32,
+      "questao": 80,
+      "materia": "Direitos Humanos",
+      "artigos": []
+    },
+    {
+      "exame": 33,
+      "questao": 49,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 33,
+      "questao": 50,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 33,
+      "questao": 62,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 33,
+      "questao": 63,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:23"
+      ]
+    },
+    {
+      "exame": 33,
+      "questao": 64,
+      "materia": "Direito Ambiental",
+      "artigos": []
+    },
+    {
+      "exame": 33,
+      "questao": 65,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:81",
+        "cdc:91",
+        "cdc:39"
+      ]
+    },
+    {
+      "exame": 34,
+      "questao": 51,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 34,
+      "questao": 52,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 34,
+      "questao": 64,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cf:12"
+      ]
+    },
+    {
+      "exame": 34,
+      "questao": 65,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 34,
+      "questao": 66,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:231",
+        "cf:49"
+      ]
+    },
+    {
+      "exame": 34,
+      "questao": 67,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:14",
+        "cdc:22",
+        "cdc:2",
+        "cdc:3",
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 35,
+      "questao": 53,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 35,
+      "questao": 54,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 35,
+      "questao": 66,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 35,
+      "questao": 67,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:961",
+        "cpc:960",
+        "cpc:963",
+        "cpc:23",
+        "cpc:964"
+      ]
+    },
+    {
+      "exame": 35,
+      "questao": 68,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:23"
+      ]
+    },
+    {
+      "exame": 35,
+      "questao": 69,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:7",
+        "cdc:25",
+        "cdc:14",
+        "cdc:20"
+      ]
+    },
+    {
+      "exame": 36,
+      "questao": 55,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 36,
+      "questao": 56,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 36,
+      "questao": 68,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 36,
+      "questao": 69,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 36,
+      "questao": 70,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cpp:158",
+        "cf:225"
+      ]
+    },
+    {
+      "exame": 36,
+      "questao": 71,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:28",
+        "cc:275",
+        "cc:264",
+        "cdc:12",
+        "cdc:14"
+      ]
+    },
+    {
+      "exame": 37,
+      "questao": 57,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 37,
+      "questao": 58,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 37,
+      "questao": 70,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cf:102"
+      ]
+    },
+    {
+      "exame": 37,
+      "questao": 71,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:21"
+      ]
+    },
+    {
+      "exame": 37,
+      "questao": 72,
+      "materia": "Direito Ambiental",
+      "artigos": []
+    },
+    {
+      "exame": 37,
+      "questao": 73,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:39"
+      ]
+    },
+    {
+      "exame": 38,
+      "questao": 11,
+      "materia": "Direito Eleitoral",
+      "artigos": []
+    },
+    {
+      "exame": 38,
+      "questao": 12,
+      "materia": "Direito Eleitoral",
+      "artigos": []
+    },
+    {
+      "exame": 38,
+      "questao": 59,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 38,
+      "questao": 60,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 38,
+      "questao": 72,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 38,
+      "questao": 73,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 38,
+      "questao": 74,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:30",
+        "cf:24"
+      ]
+    },
+    {
+      "exame": 38,
+      "questao": 75,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:51",
+        "cdc:39",
+        "cp:135-A",
+        "cdc:46",
+        "cdc:54"
+      ]
+    },
+    {
+      "exame": 39,
+      "questao": 13,
+      "materia": "Direito Eleitoral",
+      "artigos": []
+    },
+    {
+      "exame": 39,
+      "questao": 14,
+      "materia": "Direito Eleitoral",
+      "artigos": [
+        "cf:17"
+      ]
+    },
+    {
+      "exame": 39,
+      "questao": 61,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 39,
+      "questao": 62,
+      "materia": "Filosofia do Direito",
+      "artigos": [
+        "cpc:140",
+        "cpc:8"
+      ]
+    },
+    {
+      "exame": 39,
+      "questao": 74,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:376"
+      ]
+    },
+    {
+      "exame": 39,
+      "questao": 75,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:21"
+      ]
+    },
+    {
+      "exame": 39,
+      "questao": 76,
+      "materia": "Direito Ambiental",
+      "artigos": []
+    },
+    {
+      "exame": 39,
+      "questao": 77,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cf:178",
+        "cdc:6"
+      ]
+    },
+    {
+      "exame": 40,
+      "questao": 15,
+      "materia": "Direito Eleitoral",
+      "artigos": []
+    },
+    {
+      "exame": 40,
+      "questao": 16,
+      "materia": "Direito Eleitoral",
+      "artigos": []
+    },
+    {
+      "exame": 40,
+      "questao": 63,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 40,
+      "questao": 64,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 40,
+      "questao": 76,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:21"
+      ]
+    },
+    {
+      "exame": 40,
+      "questao": 77,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cc:1134"
+      ]
+    },
+    {
+      "exame": 40,
+      "questao": 78,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:23"
+      ]
+    },
+    {
+      "exame": 40,
+      "questao": 79,
+      "materia": "Direito do Consumidor",
+      "artigos": []
+    },
+    {
+      "exame": 41,
+      "questao": 17,
+      "materia": "Direito Eleitoral",
+      "artigos": []
+    },
+    {
+      "exame": 41,
+      "questao": 18,
+      "materia": "Direito Eleitoral",
+      "artigos": [
+        "cf:14"
+      ]
+    },
+    {
+      "exame": 41,
+      "questao": 65,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 41,
+      "questao": 66,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 41,
+      "questao": 78,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cf:12"
+      ]
+    },
+    {
+      "exame": 41,
+      "questao": 79,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cf:105"
+      ]
+    },
+    {
+      "exame": 41,
+      "questao": 80,
+      "materia": "Direito Ambiental",
+      "artigos": []
+    },
+    {
+      "exame": 42,
+      "questao": 19,
+      "materia": "Direito Eleitoral",
+      "artigos": []
+    },
+    {
+      "exame": 42,
+      "questao": 20,
+      "materia": "Direito Eleitoral",
+      "artigos": [
+        "cf:14"
+      ]
+    },
+    {
+      "exame": 42,
+      "questao": 67,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 42,
+      "questao": 68,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 42,
+      "questao": 80,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 43,
+      "questao": 21,
+      "materia": "Direito Eleitoral",
+      "artigos": []
+    },
+    {
+      "exame": 43,
+      "questao": 22,
+      "materia": "Direito Eleitoral",
+      "artigos": []
+    },
+    {
+      "exame": 43,
+      "questao": 69,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 43,
+      "questao": 70,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 44,
+      "questao": 23,
+      "materia": "Direito Eleitoral",
+      "artigos": [
+        "cf:14"
+      ]
+    },
+    {
+      "exame": 44,
+      "questao": 24,
+      "materia": "Direito Eleitoral",
+      "artigos": []
+    },
+    {
+      "exame": 44,
+      "questao": 71,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 44,
+      "questao": 72,
+      "materia": "Filosofia do Direito",
+      "artigos": [
+        "cf:5",
+        "cp:150"
+      ]
+    },
+    {
+      "exame": 45,
+      "questao": 25,
+      "materia": "Direito Eleitoral",
+      "artigos": []
+    },
+    {
+      "exame": 45,
+      "questao": 26,
+      "materia": "Direito Eleitoral",
+      "artigos": []
+    },
+    {
+      "exame": 45,
+      "questao": 73,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 45,
+      "questao": 74,
+      "materia": "Filosofia do Direito",
+      "artigos": []
+    },
+    {
+      "exame": 46,
+      "questao": 1,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7-A"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 2,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:30",
+        "estatuto-oab:29"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 3,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:9"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 4,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:15"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 5,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:36",
+        "estatuto-oab:39",
+        "estatuto-oab:35",
+        "estatuto-oab:40"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 6,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:24-A",
+        "cf:243",
+        "ced:50",
+        "estatuto-oab:23",
+        "estatuto-oab:22",
+        "cpc:85"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 7,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:1"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 8,
+      "materia": "Ética Profissional",
+      "artigos": [
+        "estatuto-oab:7",
+        "cp:154"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 9,
+      "materia": "Filosofia do Direito",
+      "artigos": [
+        "cp:155",
+        "cp:157"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 10,
+      "materia": "Filosofia do Direito",
+      "artigos": [
+        "cpc:140",
+        "cf:37"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 11,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:5",
+        "cf:133",
+        "cpc:103"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 12,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:20"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 13,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:102",
+        "cpc:988"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 14,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:35",
+        "cf:36"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 15,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:71",
+        "cf:75"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 16,
+      "materia": "Direito Constitucional",
+      "artigos": [
+        "cf:29"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 17,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:232",
+        "cf:231"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 18,
+      "materia": "Direitos Humanos",
+      "artigos": [
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 19,
+      "materia": "Direito Eleitoral",
+      "artigos": [
+        "cf:14"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 20,
+      "materia": "Direito Eleitoral",
+      "artigos": []
+    },
+    {
+      "exame": 46,
+      "questao": 21,
+      "materia": "Direito Internacional",
+      "artigos": [
+        "cpc:961",
+        "cpc:23"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 22,
+      "materia": "Direito Internacional",
+      "artigos": []
+    },
+    {
+      "exame": 46,
+      "questao": 23,
+      "materia": "Direito Financeiro",
+      "artigos": [
+        "cf:167"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 24,
+      "materia": "Direito Financeiro",
+      "artigos": [
+        "cf:165"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 25,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:195",
+        "cf:154",
+        "cf:195",
+        "cf:150"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 26,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:174"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 27,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:43",
+        "ctn:169",
+        "cf:5"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 28,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "cf:177",
+        "cf:150"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 29,
+      "materia": "Direito Tributário",
+      "artigos": [
+        "ctn:97",
+        "ctn:160",
+        "cf:145",
+        "ctn:77",
+        "ctn:78",
+        "ctn:96"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 30,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 46,
+      "questao": 31,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 46,
+      "questao": 32,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 46,
+      "questao": 33,
+      "materia": "Direito Administrativo",
+      "artigos": [
+        "cpc:1015"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 34,
+      "materia": "Direito Administrativo",
+      "artigos": []
+    },
+    {
+      "exame": 46,
+      "questao": 35,
+      "materia": "Direito Ambiental",
+      "artigos": [
+        "cf:225"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 36,
+      "materia": "Direito Ambiental",
+      "artigos": []
+    },
+    {
+      "exame": 46,
+      "questao": 37,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:5",
+        "cc:4",
+        "cc:3"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 38,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1641",
+        "cc:1523"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 39,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:1815",
+        "cc:1814"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 40,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:108",
+        "cpc:784",
+        "cc:166",
+        "cc:170",
+        "cc:462",
+        "cc:179",
+        "cc:169"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 41,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:518",
+        "cc:513",
+        "cc:514",
+        "cc:504"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 42,
+      "materia": "Direito Civil",
+      "artigos": [
+        "cc:682"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 43,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": [
+        "cp:155"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 44,
+      "materia": "Direito da Criança e do Adolescente",
+      "artigos": [
+        "cf:7",
+        "clt:404"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 45,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:104-A"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 46,
+      "materia": "Direito do Consumidor",
+      "artigos": [
+        "cdc:46",
+        "cdc:54",
+        "cdc:6",
+        "cdc:51"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 47,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:202",
+        "cc:77"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 48,
+      "materia": "Direito Empresarial",
+      "artigos": []
+    },
+    {
+      "exame": 46,
+      "questao": 49,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:1166"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 50,
+      "materia": "Direito Empresarial",
+      "artigos": [
+        "cc:966",
+        "cc:967",
+        "cc:971"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 51,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:512",
+        "cpc:509"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 52,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:526"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 53,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cf:102"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 54,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:1010",
+        "cpc:219",
+        "cpc:997"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 55,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:550",
+        "cpc:355",
+        "cpc:485",
+        "cpc:369",
+        "cpc:370"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 56,
+      "materia": "Processo Civil",
+      "artigos": [
+        "cpc:485"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 57,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:225",
+        "cp:14",
+        "cp:213",
+        "cp:23"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 58,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:15",
+        "cp:17",
+        "cp:14"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 59,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:29",
+        "cp:121",
+        "cp:157"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 60,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:18",
+        "cp:121",
+        "cp:73",
+        "cp:14",
+        "cp:19"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 61,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:42"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 62,
+      "materia": "Direito Penal",
+      "artigos": [
+        "cp:71",
+        "cp:70"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 63,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:396"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 64,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:384",
+        "cpp:383",
+        "cpp:155",
+        "cpp:226"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 65,
+      "materia": "Processo Penal",
+      "artigos": [
+        "estatuto-oab:7",
+        "cpp:20",
+        "cpp:5",
+        "cf:93"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 66,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cp:103",
+        "cp:107",
+        "cp:145",
+        "cpp:38",
+        "cpp:48"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 67,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cpp:639",
+        "cpp:581"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 68,
+      "materia": "Processo Penal",
+      "artigos": [
+        "cp:334-A",
+        "cp:17",
+        "cf:109",
+        "cpp:310",
+        "cpp:319",
+        "cpp:318-A",
+        "cpp:18",
+        "cpp:28-A"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 69,
+      "materia": "Direito Previdenciário",
+      "artigos": [
+        "cf:201"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 70,
+      "materia": "Direito Previdenciário",
+      "artigos": []
+    },
+    {
+      "exame": 46,
+      "questao": 71,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:461"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 72,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:404",
+        "clt:405",
+        "cf:7",
+        "clt:403",
+        "clt:428"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 73,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:611-A",
+        "cf:7",
+        "clt:73",
+        "clt:611-B",
+        "clt:7"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 74,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "clt:458",
+        "clt:58"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 75,
+      "materia": "Direito do Trabalho",
+      "artigos": [
+        "cf:1",
+        "cf:3",
+        "cf:5",
+        "cf:7"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 76,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:767",
+        "cc:368",
+        "cc:369"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 77,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:818"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 78,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:895",
+        "clt:775",
+        "cpc:997"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 79,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:789"
+      ]
+    },
+    {
+      "exame": 46,
+      "questao": 80,
+      "materia": "Processo do Trabalho",
+      "artigos": [
+        "clt:770"
+      ]
+    }
+  ]
+}

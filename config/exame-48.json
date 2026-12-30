@@ -1,0 +1,223 @@
+{
+  "rodadas": 3,
+  "concorrencia": 8,
+  "timeoutMs": 300000,
+  "participantes": [
+    {
+      "id": "gpt-5.6-luna",
+      "tipo": "openai-compat",
+      "baseUrl": "https://api.openai.com/v1",
+      "modelo": "gpt-5.6-luna",
+      "chaveEnv": "OPENAI_API_KEY",
+      "maxTokens": 1200,
+      "precoUsdPorMilhao": {
+        "entrada": 0.2,
+        "saida": 1.2
+      },
+      "campoMaxTokens": "max_completion_tokens",
+      "params": {
+        "reasoning_effort": "none"
+      }
+    },
+    {
+      "id": "gpt-6-sol",
+      "tipo": "openai-compat",
+      "baseUrl": "https://api.openai.com/v1",
+      "modelo": "gpt-6-sol",
+      "chaveEnv": "OPENAI_API_KEY",
+      "maxTokens": 1200,
+      "precoUsdPorMilhao": {
+        "entrada": 2,
+        "saida": 10
+      },
+      "campoMaxTokens": "max_completion_tokens",
+      "params": {
+        "reasoning_effort": "none"
+      }
+    },
+    {
+      "id": "gpt-6.1-sol-low",
+      "tipo": "openai-compat",
+      "baseUrl": "https://api.openai.com/v1",
+      "modelo": "gpt-6.1-sol",
+      "chaveEnv": "OPENAI_API_KEY",
+      "maxTokens": 4000,
+      "precoUsdPorMilhao": {
+        "entrada": 2,
+        "saida": 10
+      },
+      "campoMaxTokens": "max_completion_tokens",
+      "params": {
+        "reasoning_effort": "low"
+      }
+    },
+    {
+      "id": "gpt-4o",
+      "tipo": "openai-compat",
+      "baseUrl": "https://api.openai.com/v1",
+      "modelo": "gpt-4o",
+      "chaveEnv": "OPENAI_API_KEY",
+      "maxTokens": 1200,
+      "precoUsdPorMilhao": {
+        "entrada": 2.5,
+        "saida": 10
+      },
+      "params": {
+        "temperature": 0.4
+      }
+    },
+    {
+      "id": "claude-opus-5.5-low",
+      "tipo": "openai-compat",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "modelo": "anthropic/claude-opus-5.5",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "maxTokens": 4000,
+      "precoUsdPorMilhao": {
+        "entrada": 4,
+        "saida": 20
+      },
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5.5-low",
+      "tipo": "openai-compat",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "modelo": "anthropic/claude-sonnet-5.5",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "maxTokens": 4000,
+      "precoUsdPorMilhao": {
+        "entrada": 2,
+        "saida": 10
+      },
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      }
+    },
+    {
+      "id": "gemini-4-argon-low",
+      "tipo": "openai-compat",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "modelo": "google/gemini-4-argon",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "maxTokens": 4000,
+      "precoUsdPorMilhao": {
+        "entrada": 2,
+        "saida": 10
+      },
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      }
+    },
+    {
+      "id": "qwen3.8-max-prime-low",
+      "tipo": "openai-compat",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "modelo": "qwen/qwen3.8-max-prime",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "maxTokens": 4000,
+      "precoUsdPorMilhao": {
+        "entrada": 4,
+        "saida": 12
+      },
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "tipo": "openai-compat",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "modelo": "deepseek/deepseek-v4.1-flash",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "maxTokens": 2000,
+      "precoUsdPorMilhao": {
+        "entrada": 0.051,
+        "saida": 0.567
+      },
+      "params": {
+        "temperature": 0.4,
+        "reasoning": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "glm-5.3-flashx-legal-low",
+      "tipo": "openai-compat",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "modelo": "z-ai/glm-5.3-flashx-legal",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "maxTokens": 4000,
+      "precoUsdPorMilhao": {
+        "entrada": 0.37,
+        "saida": 1.25
+      },
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "tipo": "openai-compat",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "modelo": "moonshotai/kimi-k3.1-pro",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "maxTokens": 2000,
+      "precoUsdPorMilhao": {
+        "entrada": 2,
+        "saida": 10
+      },
+      "params": {
+        "temperature": 0.4,
+        "reasoning": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "id": "mistral-large-4-low",
+      "tipo": "openai-compat",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "modelo": "mistralai/mistral-large-4-0",
+      "chaveEnv": "OPENROUTER_API_KEY",
+      "maxTokens": 16000,
+      "precoUsdPorMilhao": {
+        "entrada": 0.7,
+        "saida": 2.1
+      },
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      }
+    },
+    {
+      "id": "sabia",
+      "tipo": "openai-compat",
+      "baseUrl": "https://chat.maritaca.ai/api",
+      "modelo": "s5",
+      "chaveEnv": "MARITACA_API_KEY",
+      "maxTokens": 1200,
+      "params": {
+        "temperature": 0.4
+      },
+      "precoUsdPorMilhao": {
+        "entrada": 0.09,
+        "saida": 0.45
+      }
+    }
+  ]
+}

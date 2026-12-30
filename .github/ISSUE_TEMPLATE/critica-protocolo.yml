@@ -1,0 +1,21 @@
+name: Crítica ao protocolo
+description: Aponte um problema de método antes do congelamento do pré-registro
+labels: ["protocolo"]
+body:
+  - type: input
+    id: regra
+    attributes:
+      label: Qual regra ou seção
+      description: Por exemplo, PROTOCOLO.md §4 (fundamento inexistente)
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: O problema
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: O que você propõe
